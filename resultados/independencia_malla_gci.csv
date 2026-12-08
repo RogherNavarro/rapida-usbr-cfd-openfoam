@@ -1,0 +1,9 @@
+qoi,unit,M3_gruesa,M2_media,M1_fina,r32,r21,R_ratio,regime,p_apparent,p_used,phi_ext_21,ea21_pct,ea32_pct,e_ext21_pct,GCI_fine21_pct
+Tirante medio en Poza USBR II (s=88.5-100.8 m),m,0.3227,0.396,0.4168,2.0,2.0,0.2838,Convergencia monotonica,1.817,1.817,0.425,4.988,18.499,1.938,2.47
+Tirante en umbral terminal de Poza (s=102.0 m),m,0.3851,0.6043,0.54,2.0,2.0,-0.2933,Convergencia oscilatoria,1.769,1.769,0.5133,11.907,36.273,5.2,6.179
+Velocidad media en pie de rapida (s=87.2 m),m/s,15.221,15.266,15.386,1.2015,1.5558,2.6667,Divergencia monotonica local,,2.0,15.4705,0.78,0.295,0.546,0.686
+Velocidad media en zona de rodillo de Poza (s=93-100.8 m),m/s,8.4205,8.0198,7.4997,2.0,2.0,1.2983,Divergencia monotonica local,,2.0,7.3263,6.936,4.996,2.367,2.89
+Velocidad media en Sonda 5 (Fin de Poza / Rodillo),m/s,0.9119,1.273,1.9161,2.0,2.0,1.7809,Divergencia monotonica local,,2.0,2.1305,33.563,28.366,10.062,13.985
+Presion media de fondo en Poza USBR II (base_canal),kPa,7.5666,8.396,6.4487,2.0,2.0,-2.3478,Oscilacion divergente,,2.0,5.7996,30.197,9.879,11.192,12.582
+Presion maxima de estancamiento en dados (base_canal),kPa,110.883,171.94,139.384,2.0,2.0,-0.5332,Convergencia oscilatoria,0.907,0.907,102.1961,23.357,35.511,36.389,33.35
+Presion minima de succion en Poza (base_canal),kPa,-175.968,-139.392,-134.234,2.0,2.0,0.141,Convergencia monotonica,2.826,2.826,-133.3872,3.843,26.24,0.635,0.789

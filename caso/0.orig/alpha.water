@@ -1,0 +1,69 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      alpha.water;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// entrada_agua: 100% agua (Z <= 32.9175 m, y0 = 0.8646 m).
+// entrada_aire: fase aire (si hay reflujo regresa como aire, inletValue 0).
+
+dimensions      [0 0 0 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    base_canal
+    {
+        type            zeroGradient;
+    }
+
+    paredes_canal
+    {
+        type            zeroGradient;
+    }
+
+    entrada_agua
+    {
+        type            fixedValue;
+        value           uniform 1;
+    }
+
+    entrada_aire
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    salida_canal
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    tapa_canal
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    backgroundBox
+    {
+        type            zeroGradient;
+    }
+}
+
+// ************************************************************************* //

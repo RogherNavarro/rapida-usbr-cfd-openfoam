@@ -1,0 +1,1541 @@
+{
+  "zones": {
+    "M3_gruesa": {
+      "base_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 5993,
+          "wet_area_m2": 30.492,
+          "p_min_kPa": -5.79,
+          "p_p01_kPa": -0.72,
+          "p_mean_kPa": 5.53,
+          "p_p95_kPa": 8.87,
+          "p_max_kPa": 11.11,
+          "total_normal_force_kN": 168.7,
+          "sigma_cav_p01_3631m": 1.129,
+          "sigma_cav_min_3631m": 1.037,
+          "k_mean_m2s2": 0.238,
+          "nut_mean_m2s": 0.000402,
+          "p_min_coord": [
+            108.48,
+            3.44,
+            30.19
+          ],
+          "p_max_coord": [
+            109.86,
+            1.02,
+            30.73
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 18679,
+          "wet_area_m2": 103.234,
+          "p_min_kPa": -20.02,
+          "p_p01_kPa": -9.17,
+          "p_mean_kPa": 2.8,
+          "p_p95_kPa": 6.53,
+          "p_max_kPa": 22.26,
+          "total_normal_force_kN": 289.1,
+          "sigma_cav_p01_3631m": 0.976,
+          "sigma_cav_min_3631m": 0.779,
+          "k_mean_m2s2": 0.9035,
+          "nut_mean_m2s": 0.00081,
+          "p_min_coord": [
+            69.12,
+            21.19,
+            19.7
+          ],
+          "p_max_coord": [
+            65.47,
+            21.28,
+            18.84
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 6768,
+          "wet_area_m2": 44.741,
+          "p_min_kPa": -27.53,
+          "p_p01_kPa": -13.39,
+          "p_mean_kPa": 0.62,
+          "p_p95_kPa": 6.32,
+          "p_max_kPa": 23.09,
+          "total_normal_force_kN": 27.72,
+          "sigma_cav_p01_3631m": 0.413,
+          "sigma_cav_min_3631m": 0.295,
+          "k_mean_m2s2": 1.3509,
+          "nut_mean_m2s": 0.001003,
+          "p_min_coord": [
+            53.41,
+            28.35,
+            14.84
+          ],
+          "p_max_coord": [
+            53.46,
+            28.38,
+            14.84
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 2724,
+          "wet_area_m2": 21.131,
+          "p_min_kPa": -52.62,
+          "p_p01_kPa": -20.22,
+          "p_mean_kPa": 2.68,
+          "p_p95_kPa": 41.23,
+          "p_max_kPa": 86.69,
+          "total_normal_force_kN": 56.67,
+          "sigma_cav_p01_3631m": 0.356,
+          "sigma_cav_min_3631m": 0.086,
+          "k_mean_m2s2": 2.1346,
+          "nut_mean_m2s": 0.001147,
+          "p_min_coord": [
+            39.27,
+            31.92,
+            4.79
+          ],
+          "p_max_coord": [
+            37.84,
+            32.48,
+            3.25
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 10571,
+          "wet_area_m2": 38.879,
+          "p_min_kPa": -175.97,
+          "p_p01_kPa": -55.36,
+          "p_mean_kPa": 5.46,
+          "p_p95_kPa": 46.7,
+          "p_max_kPa": 110.88,
+          "total_normal_force_kN": 212.37,
+          "sigma_cav_p01_3631m": 0.063,
+          "sigma_cav_min_3631m": -0.941,
+          "k_mean_m2s2": 1.8023,
+          "nut_mean_m2s": 0.001034,
+          "p_min_coord": [
+            37.62,
+            33.2,
+            3.14
+          ],
+          "p_max_coord": [
+            37.64,
+            32.58,
+            3.16
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 2436,
+          "wet_area_m2": 13.484,
+          "p_min_kPa": -13.31,
+          "p_p01_kPa": -6.42,
+          "p_mean_kPa": 2.86,
+          "p_p95_kPa": 7.25,
+          "p_max_kPa": 13.33,
+          "total_normal_force_kN": 38.59,
+          "sigma_cav_p01_3631m": 1.026,
+          "sigma_cav_min_3631m": 0.901,
+          "k_mean_m2s2": 0.4725,
+          "nut_mean_m2s": 0.000644,
+          "p_min_coord": [
+            22.19,
+            40.45,
+            3.68
+          ],
+          "p_max_coord": [
+            18.53,
+            43.15,
+            1.65
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 2077,
+          "wet_area_m2": 10.657,
+          "p_min_kPa": -4.47,
+          "p_p01_kPa": -1.21,
+          "p_mean_kPa": 9.04,
+          "p_p95_kPa": 20.48,
+          "p_max_kPa": 31.29,
+          "total_normal_force_kN": 96.37,
+          "sigma_cav_p01_3631m": 0.514,
+          "sigma_cav_min_3631m": 0.487,
+          "k_mean_m2s2": 0.5819,
+          "nut_mean_m2s": 0.000681,
+          "p_min_coord": [
+            16.27,
+            41.65,
+            1.25
+          ],
+          "p_max_coord": [
+            17.48,
+            41.85,
+            1.35
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "base_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 4723,
+          "wet_area_m2": 21.21,
+          "p_min_kPa": -7.51,
+          "p_p01_kPa": -0.07,
+          "p_mean_kPa": 5.15,
+          "p_p95_kPa": 12.44,
+          "p_max_kPa": 15.85,
+          "total_normal_force_kN": 109.14,
+          "sigma_cav_p01_3631m": 0.523,
+          "sigma_cav_min_3631m": 0.462,
+          "k_mean_m2s2": 0.5573,
+          "nut_mean_m2s": 0.000675,
+          "p_min_coord": [
+            4.0,
+            37.56,
+            0.32
+          ],
+          "p_max_coord": [
+            7.2,
+            39.05,
+            0.56
+          ]
+        }
+      },
+      "paredes_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 4710,
+          "wet_area_m2": 21.152,
+          "p_min_kPa": -4.34,
+          "p_p01_kPa": -1.29,
+          "p_mean_kPa": 3.05,
+          "p_p95_kPa": 8.65,
+          "p_max_kPa": 10.94,
+          "total_normal_force_kN": 64.42,
+          "sigma_cav_p01_3631m": 1.119,
+          "sigma_cav_min_3631m": 1.063,
+          "k_mean_m2s2": 0.2255,
+          "nut_mean_m2s": 0.000352,
+          "p_min_coord": [
+            104.35,
+            3.68,
+            29.6
+          ],
+          "p_max_coord": [
+            118.58,
+            0.53,
+            32.08
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 15097,
+          "wet_area_m2": 45.3,
+          "p_min_kPa": -15.39,
+          "p_p01_kPa": -5.66,
+          "p_mean_kPa": 1.27,
+          "p_p95_kPa": 6.72,
+          "p_max_kPa": 14.77,
+          "total_normal_force_kN": 57.57,
+          "sigma_cav_p01_3631m": 1.039,
+          "sigma_cav_min_3631m": 0.863,
+          "k_mean_m2s2": 0.8106,
+          "nut_mean_m2s": 0.000614,
+          "p_min_coord": [
+            69.72,
+            19.17,
+            20.35
+          ],
+          "p_max_coord": [
+            72.46,
+            18.0,
+            20.97
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 4411,
+          "wet_area_m2": 10.318,
+          "p_min_kPa": -23.41,
+          "p_p01_kPa": -12.91,
+          "p_mean_kPa": 0.31,
+          "p_p95_kPa": 5.76,
+          "p_max_kPa": 25.57,
+          "total_normal_force_kN": 3.16,
+          "sigma_cav_p01_3631m": 0.417,
+          "sigma_cav_min_3631m": 0.329,
+          "k_mean_m2s2": 1.2198,
+          "nut_mean_m2s": 0.000712,
+          "p_min_coord": [
+            42.92,
+            30.32,
+            8.73
+          ],
+          "p_max_coord": [
+            43.43,
+            30.11,
+            9.16
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 1894,
+          "wet_area_m2": 3.28,
+          "p_min_kPa": -23.93,
+          "p_p01_kPa": -18.82,
+          "p_mean_kPa": 0.89,
+          "p_p95_kPa": 19.24,
+          "p_max_kPa": 43.19,
+          "total_normal_force_kN": 2.92,
+          "sigma_cav_p01_3631m": 0.367,
+          "sigma_cav_min_3631m": 0.325,
+          "k_mean_m2s2": 2.0428,
+          "nut_mean_m2s": 0.00083,
+          "p_min_coord": [
+            39.58,
+            31.67,
+            5.29
+          ],
+          "p_max_coord": [
+            37.77,
+            32.4,
+            3.25
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 3788,
+          "wet_area_m2": 11.546,
+          "p_min_kPa": -75.33,
+          "p_p01_kPa": -12.2,
+          "p_mean_kPa": 2.59,
+          "p_p95_kPa": 19.02,
+          "p_max_kPa": 60.0,
+          "total_normal_force_kN": 29.87,
+          "sigma_cav_p01_3631m": 0.423,
+          "sigma_cav_min_3631m": -0.103,
+          "k_mean_m2s2": 1.1744,
+          "nut_mean_m2s": 0.000728,
+          "p_min_coord": [
+            37.48,
+            32.52,
+            3.12
+          ],
+          "p_max_coord": [
+            37.55,
+            32.49,
+            3.15
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 1877,
+          "wet_area_m2": 5.305,
+          "p_min_kPa": -7.66,
+          "p_p01_kPa": -3.93,
+          "p_mean_kPa": 1.77,
+          "p_p95_kPa": 6.73,
+          "p_max_kPa": 12.41,
+          "total_normal_force_kN": 9.39,
+          "sigma_cav_p01_3631m": 1.071,
+          "sigma_cav_min_3631m": 1.003,
+          "k_mean_m2s2": 0.4606,
+          "nut_mean_m2s": 0.00048,
+          "p_min_coord": [
+            18.27,
+            41.32,
+            1.82
+          ],
+          "p_max_coord": [
+            18.68,
+            43.29,
+            1.7
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 1681,
+          "wet_area_m2": 10.3,
+          "p_min_kPa": -5.91,
+          "p_p01_kPa": -3.39,
+          "p_mean_kPa": 6.73,
+          "p_p95_kPa": 19.57,
+          "p_max_kPa": 24.92,
+          "total_normal_force_kN": 69.28,
+          "sigma_cav_p01_3631m": 0.496,
+          "sigma_cav_min_3631m": 0.475,
+          "k_mean_m2s2": 0.526,
+          "nut_mean_m2s": 0.000626,
+          "p_min_coord": [
+            17.84,
+            41.46,
+            1.78
+          ],
+          "p_max_coord": [
+            17.8,
+            43.52,
+            1.36
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M3_gruesa",
+          "patch": "paredes_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 3248,
+          "wet_area_m2": 18.532,
+          "p_min_kPa": -6.15,
+          "p_p01_kPa": -2.36,
+          "p_mean_kPa": 2.82,
+          "p_p95_kPa": 11.78,
+          "p_max_kPa": 13.07,
+          "total_normal_force_kN": 52.32,
+          "sigma_cav_p01_3631m": 0.504,
+          "sigma_cav_min_3631m": 0.473,
+          "k_mean_m2s2": 0.5187,
+          "nut_mean_m2s": 0.0006,
+          "p_min_coord": [
+            0.95,
+            34.09,
+            0.23
+          ],
+          "p_max_coord": [
+            7.45,
+            39.81,
+            0.61
+          ]
+        }
+      }
+    },
+    "M2_media": {
+      "base_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 5998,
+          "wet_area_m2": 30.504,
+          "p_min_kPa": -5.09,
+          "p_p01_kPa": -0.48,
+          "p_mean_kPa": 5.54,
+          "p_p95_kPa": 8.9,
+          "p_max_kPa": 10.54,
+          "total_normal_force_kN": 169.07,
+          "sigma_cav_p01_3631m": 1.133,
+          "sigma_cav_min_3631m": 1.05,
+          "k_mean_m2s2": 0.2331,
+          "nut_mean_m2s": 0.000397,
+          "p_min_coord": [
+            108.48,
+            3.44,
+            30.19
+          ],
+          "p_max_coord": [
+            109.86,
+            1.01,
+            30.73
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 18664,
+          "wet_area_m2": 103.18,
+          "p_min_kPa": -18.41,
+          "p_p01_kPa": -7.37,
+          "p_mean_kPa": 2.82,
+          "p_p95_kPa": 6.13,
+          "p_max_kPa": 19.15,
+          "total_normal_force_kN": 291.3,
+          "sigma_cav_p01_3631m": 1.008,
+          "sigma_cav_min_3631m": 0.808,
+          "k_mean_m2s2": 0.9029,
+          "nut_mean_m2s": 0.000818,
+          "p_min_coord": [
+            67.73,
+            21.81,
+            19.32
+          ],
+          "p_max_coord": [
+            69.59,
+            19.52,
+            19.96
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 6814,
+          "wet_area_m2": 44.62,
+          "p_min_kPa": -26.46,
+          "p_p01_kPa": -11.57,
+          "p_mean_kPa": 0.64,
+          "p_p95_kPa": 5.63,
+          "p_max_kPa": 20.65,
+          "total_normal_force_kN": 28.65,
+          "sigma_cav_p01_3631m": 0.428,
+          "sigma_cav_min_3631m": 0.304,
+          "k_mean_m2s2": 1.3044,
+          "nut_mean_m2s": 0.00099,
+          "p_min_coord": [
+            42.92,
+            30.6,
+            8.61
+          ],
+          "p_max_coord": [
+            53.46,
+            28.38,
+            14.85
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 2969,
+          "wet_area_m2": 21.548,
+          "p_min_kPa": -43.5,
+          "p_p01_kPa": -16.8,
+          "p_mean_kPa": 2.61,
+          "p_p95_kPa": 41.43,
+          "p_max_kPa": 74.08,
+          "total_normal_force_kN": 56.21,
+          "sigma_cav_p01_3631m": 0.384,
+          "sigma_cav_min_3631m": 0.162,
+          "k_mean_m2s2": 1.7505,
+          "nut_mean_m2s": 0.001023,
+          "p_min_coord": [
+            41.77,
+            30.92,
+            7.48
+          ],
+          "p_max_coord": [
+            37.95,
+            32.95,
+            3.22
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 11898,
+          "wet_area_m2": 43.527,
+          "p_min_kPa": -139.39,
+          "p_p01_kPa": -36.56,
+          "p_mean_kPa": 6.3,
+          "p_p95_kPa": 49.06,
+          "p_max_kPa": 171.94,
+          "total_normal_force_kN": 274.03,
+          "sigma_cav_p01_3631m": 0.22,
+          "sigma_cav_min_3631m": -0.636,
+          "k_mean_m2s2": 1.7233,
+          "nut_mean_m2s": 0.001054,
+          "p_min_coord": [
+            37.62,
+            33.2,
+            3.14
+          ],
+          "p_max_coord": [
+            29.59,
+            36.06,
+            3.36
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 2654,
+          "wet_area_m2": 14.664,
+          "p_min_kPa": -5.49,
+          "p_p01_kPa": -2.64,
+          "p_mean_kPa": 4.56,
+          "p_p95_kPa": 8.38,
+          "p_max_kPa": 12.67,
+          "total_normal_force_kN": 66.89,
+          "sigma_cav_p01_3631m": 1.094,
+          "sigma_cav_min_3631m": 1.042,
+          "k_mean_m2s2": 0.4614,
+          "nut_mean_m2s": 0.000644,
+          "p_min_coord": [
+            22.35,
+            41.03,
+            3.64
+          ],
+          "p_max_coord": [
+            18.61,
+            43.27,
+            1.67
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 1943,
+          "wet_area_m2": 11.525,
+          "p_min_kPa": -2.0,
+          "p_p01_kPa": -0.57,
+          "p_mean_kPa": 7.29,
+          "p_p95_kPa": 18.38,
+          "p_max_kPa": 25.94,
+          "total_normal_force_kN": 83.99,
+          "sigma_cav_p01_3631m": 0.519,
+          "sigma_cav_min_3631m": 0.507,
+          "k_mean_m2s2": 0.5462,
+          "nut_mean_m2s": 0.000716,
+          "p_min_coord": [
+            16.27,
+            41.65,
+            1.25
+          ],
+          "p_max_coord": [
+            17.83,
+            43.45,
+            1.36
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M2_media",
+          "patch": "base_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 4622,
+          "wet_area_m2": 23.693,
+          "p_min_kPa": -8.47,
+          "p_p01_kPa": -0.3,
+          "p_mean_kPa": 4.21,
+          "p_p95_kPa": 10.17,
+          "p_max_kPa": 13.82,
+          "total_normal_force_kN": 99.84,
+          "sigma_cav_p01_3631m": 0.522,
+          "sigma_cav_min_3631m": 0.454,
+          "k_mean_m2s2": 0.5666,
+          "nut_mean_m2s": 0.000713,
+          "p_min_coord": [
+            3.11,
+            35.69,
+            0.2
+          ],
+          "p_max_coord": [
+            2.79,
+            35.81,
+            0.17
+          ]
+        }
+      },
+      "paredes_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 4764,
+          "wet_area_m2": 21.094,
+          "p_min_kPa": -3.35,
+          "p_p01_kPa": -1.03,
+          "p_mean_kPa": 3.09,
+          "p_p95_kPa": 8.61,
+          "p_max_kPa": 10.37,
+          "total_normal_force_kN": 65.08,
+          "sigma_cav_p01_3631m": 1.123,
+          "sigma_cav_min_3631m": 1.081,
+          "k_mean_m2s2": 0.22,
+          "nut_mean_m2s": 0.000348,
+          "p_min_coord": [
+            107.94,
+            1.86,
+            30.95
+          ],
+          "p_max_coord": [
+            118.58,
+            0.53,
+            32.08
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 15031,
+          "wet_area_m2": 43.757,
+          "p_min_kPa": -13.16,
+          "p_p01_kPa": -4.08,
+          "p_mean_kPa": 1.3,
+          "p_p95_kPa": 5.62,
+          "p_max_kPa": 11.22,
+          "total_normal_force_kN": 56.84,
+          "sigma_cav_p01_3631m": 1.068,
+          "sigma_cav_min_3631m": 0.903,
+          "k_mean_m2s2": 0.7995,
+          "nut_mean_m2s": 0.000613,
+          "p_min_coord": [
+            69.72,
+            19.17,
+            20.35
+          ],
+          "p_max_coord": [
+            70.68,
+            18.76,
+            20.57
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 4577,
+          "wet_area_m2": 9.243,
+          "p_min_kPa": -23.02,
+          "p_p01_kPa": -12.07,
+          "p_mean_kPa": 0.28,
+          "p_p95_kPa": 5.41,
+          "p_max_kPa": 20.72,
+          "total_normal_force_kN": 2.63,
+          "sigma_cav_p01_3631m": 0.424,
+          "sigma_cav_min_3631m": 0.332,
+          "k_mean_m2s2": 1.1908,
+          "nut_mean_m2s": 0.000678,
+          "p_min_coord": [
+            42.83,
+            30.36,
+            8.73
+          ],
+          "p_max_coord": [
+            43.43,
+            30.11,
+            9.16
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 1870,
+          "wet_area_m2": 2.985,
+          "p_min_kPa": -25.45,
+          "p_p01_kPa": -12.35,
+          "p_mean_kPa": 0.77,
+          "p_p95_kPa": 12.58,
+          "p_max_kPa": 43.11,
+          "total_normal_force_kN": 2.31,
+          "sigma_cav_p01_3631m": 0.421,
+          "sigma_cav_min_3631m": 0.312,
+          "k_mean_m2s2": 1.7512,
+          "nut_mean_m2s": 0.000753,
+          "p_min_coord": [
+            40.86,
+            31.15,
+            6.74
+          ],
+          "p_max_coord": [
+            37.73,
+            32.42,
+            3.23
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 4257,
+          "wet_area_m2": 19.774,
+          "p_min_kPa": -56.0,
+          "p_p01_kPa": -11.11,
+          "p_mean_kPa": 2.26,
+          "p_p95_kPa": 17.24,
+          "p_max_kPa": 122.17,
+          "total_normal_force_kN": 44.7,
+          "sigma_cav_p01_3631m": 0.432,
+          "sigma_cav_min_3631m": 0.058,
+          "k_mean_m2s2": 1.323,
+          "nut_mean_m2s": 0.000879,
+          "p_min_coord": [
+            37.48,
+            32.52,
+            3.12
+          ],
+          "p_max_coord": [
+            29.56,
+            35.93,
+            3.36
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 2185,
+          "wet_area_m2": 10.943,
+          "p_min_kPa": -3.75,
+          "p_p01_kPa": -1.68,
+          "p_mean_kPa": 2.15,
+          "p_p95_kPa": 7.63,
+          "p_max_kPa": 12.15,
+          "total_normal_force_kN": 23.49,
+          "sigma_cav_p01_3631m": 1.112,
+          "sigma_cav_min_3631m": 1.074,
+          "k_mean_m2s2": 0.4242,
+          "nut_mean_m2s": 0.000553,
+          "p_min_coord": [
+            22.71,
+            41.6,
+            3.7
+          ],
+          "p_max_coord": [
+            18.68,
+            43.29,
+            1.7
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 1560,
+          "wet_area_m2": 8.308,
+          "p_min_kPa": -2.73,
+          "p_p01_kPa": -0.99,
+          "p_mean_kPa": 6.35,
+          "p_p95_kPa": 17.82,
+          "p_max_kPa": 24.63,
+          "total_normal_force_kN": 52.78,
+          "sigma_cav_p01_3631m": 0.516,
+          "sigma_cav_min_3631m": 0.501,
+          "k_mean_m2s2": 0.4917,
+          "nut_mean_m2s": 0.000606,
+          "p_min_coord": [
+            16.26,
+            41.64,
+            1.33
+          ],
+          "p_max_coord": [
+            17.8,
+            43.52,
+            1.36
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M2_media",
+          "patch": "paredes_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 3168,
+          "wet_area_m2": 15.826,
+          "p_min_kPa": -7.86,
+          "p_p01_kPa": -1.56,
+          "p_mean_kPa": 2.81,
+          "p_p95_kPa": 9.76,
+          "p_max_kPa": 14.33,
+          "total_normal_force_kN": 44.53,
+          "sigma_cav_p01_3631m": 0.511,
+          "sigma_cav_min_3631m": 0.459,
+          "k_mean_m2s2": 0.499,
+          "nut_mean_m2s": 0.00057,
+          "p_min_coord": [
+            0.97,
+            34.1,
+            0.41
+          ],
+          "p_max_coord": [
+            8.83,
+            38.28,
+            0.74
+          ]
+        }
+      }
+    },
+    "M1_fina": {
+      "base_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 6522,
+          "wet_area_m2": 30.515,
+          "p_min_kPa": -4.46,
+          "p_p01_kPa": -0.34,
+          "p_mean_kPa": 5.51,
+          "p_p95_kPa": 8.84,
+          "p_max_kPa": 10.09,
+          "total_normal_force_kN": 168.27,
+          "sigma_cav_p01_3631m": 1.136,
+          "sigma_cav_min_3631m": 1.061,
+          "k_mean_m2s2": 0.2338,
+          "nut_mean_m2s": 0.000415,
+          "p_min_coord": [
+            107.99,
+            3.9,
+            30.04
+          ],
+          "p_max_coord": [
+            109.86,
+            1.01,
+            30.73
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 20094,
+          "wet_area_m2": 102.474,
+          "p_min_kPa": -14.64,
+          "p_p01_kPa": -3.63,
+          "p_mean_kPa": 2.79,
+          "p_p95_kPa": 5.63,
+          "p_max_kPa": 12.62,
+          "total_normal_force_kN": 285.65,
+          "sigma_cav_p01_3631m": 1.076,
+          "sigma_cav_min_3631m": 0.876,
+          "k_mean_m2s2": 0.8341,
+          "nut_mean_m2s": 0.000814,
+          "p_min_coord": [
+            63.12,
+            24.03,
+            18.04
+          ],
+          "p_max_coord": [
+            76.71,
+            18.2,
+            21.73
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 7266,
+          "wet_area_m2": 43.987,
+          "p_min_kPa": -15.46,
+          "p_p01_kPa": -8.0,
+          "p_mean_kPa": 0.57,
+          "p_p95_kPa": 3.89,
+          "p_max_kPa": 11.05,
+          "total_normal_force_kN": 24.99,
+          "sigma_cav_p01_3631m": 0.457,
+          "sigma_cav_min_3631m": 0.395,
+          "k_mean_m2s2": 1.103,
+          "nut_mean_m2s": 0.000919,
+          "p_min_coord": [
+            43.48,
+            31.81,
+            8.64
+          ],
+          "p_max_coord": [
+            53.46,
+            28.38,
+            14.85
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 3988,
+          "wet_area_m2": 21.294,
+          "p_min_kPa": -21.94,
+          "p_p01_kPa": -8.23,
+          "p_mean_kPa": 2.72,
+          "p_p95_kPa": 24.69,
+          "p_max_kPa": 65.96,
+          "total_normal_force_kN": 57.83,
+          "sigma_cav_p01_3631m": 0.456,
+          "sigma_cav_min_3631m": 0.341,
+          "k_mean_m2s2": 1.358,
+          "nut_mean_m2s": 0.000807,
+          "p_min_coord": [
+            43.78,
+            32.82,
+            8.53
+          ],
+          "p_max_coord": [
+            38.36,
+            33.71,
+            3.26
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 16291,
+          "wet_area_m2": 43.243,
+          "p_min_kPa": -134.23,
+          "p_p01_kPa": -30.48,
+          "p_mean_kPa": 6.12,
+          "p_p95_kPa": 40.79,
+          "p_max_kPa": 139.38,
+          "total_normal_force_kN": 264.43,
+          "sigma_cav_p01_3631m": 0.27,
+          "sigma_cav_min_3631m": -0.593,
+          "k_mean_m2s2": 1.774,
+          "nut_mean_m2s": 0.001069,
+          "p_min_coord": [
+            37.62,
+            33.2,
+            3.14
+          ],
+          "p_max_coord": [
+            29.65,
+            36.21,
+            3.52
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 2875,
+          "wet_area_m2": 14.733,
+          "p_min_kPa": -3.51,
+          "p_p01_kPa": -1.6,
+          "p_mean_kPa": 4.72,
+          "p_p95_kPa": 8.55,
+          "p_max_kPa": 12.67,
+          "total_normal_force_kN": 69.57,
+          "sigma_cav_p01_3631m": 1.113,
+          "sigma_cav_min_3631m": 1.078,
+          "k_mean_m2s2": 0.3388,
+          "nut_mean_m2s": 0.000558,
+          "p_min_coord": [
+            22.45,
+            41.07,
+            3.67
+          ],
+          "p_max_coord": [
+            18.54,
+            43.15,
+            1.65
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 2418,
+          "wet_area_m2": 10.815,
+          "p_min_kPa": -1.7,
+          "p_p01_kPa": -0.32,
+          "p_mean_kPa": 7.65,
+          "p_p95_kPa": 19.07,
+          "p_max_kPa": 24.66,
+          "total_normal_force_kN": 82.76,
+          "sigma_cav_p01_3631m": 0.521,
+          "sigma_cav_min_3631m": 0.51,
+          "k_mean_m2s2": 0.485,
+          "nut_mean_m2s": 0.000644,
+          "p_min_coord": [
+            14.57,
+            41.3,
+            1.11
+          ],
+          "p_max_coord": [
+            17.72,
+            43.15,
+            1.35
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M1_fina",
+          "patch": "base_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 5089,
+          "wet_area_m2": 23.238,
+          "p_min_kPa": -8.26,
+          "p_p01_kPa": 0.11,
+          "p_mean_kPa": 4.96,
+          "p_p95_kPa": 10.49,
+          "p_max_kPa": 17.93,
+          "total_normal_force_kN": 115.3,
+          "sigma_cav_p01_3631m": 0.525,
+          "sigma_cav_min_3631m": 0.455,
+          "k_mean_m2s2": 0.4972,
+          "nut_mean_m2s": 0.00068,
+          "p_min_coord": [
+            4.56,
+            36.56,
+            0.32
+          ],
+          "p_max_coord": [
+            8.46,
+            38.09,
+            0.61
+          ]
+        }
+      },
+      "paredes_canal": {
+        "I-A: Entrada y Codo Superior (0-15 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "I-A: Entrada y Codo Superior (0-15 m)",
+          "wet_faces": 5006,
+          "wet_area_m2": 21.092,
+          "p_min_kPa": -3.92,
+          "p_p01_kPa": -0.84,
+          "p_mean_kPa": 3.07,
+          "p_p95_kPa": 8.58,
+          "p_max_kPa": 10.2,
+          "total_normal_force_kN": 64.76,
+          "sigma_cav_p01_3631m": 1.127,
+          "sigma_cav_min_3631m": 1.071,
+          "k_mean_m2s2": 0.2179,
+          "nut_mean_m2s": 0.000361,
+          "p_min_coord": [
+            104.35,
+            3.68,
+            29.6
+          ],
+          "p_max_coord": [
+            118.58,
+            0.53,
+            32.08
+          ]
+        },
+        "I-B: Tramos Lineales 1-2 (15-65 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "I-B: Tramos Lineales 1-2 (15-65 m)",
+          "wet_faces": 14526,
+          "wet_area_m2": 40.002,
+          "p_min_kPa": -12.91,
+          "p_p01_kPa": -4.64,
+          "p_mean_kPa": 1.27,
+          "p_p95_kPa": 5.99,
+          "p_max_kPa": 13.5,
+          "total_normal_force_kN": 50.7,
+          "sigma_cav_p01_3631m": 1.058,
+          "sigma_cav_min_3631m": 0.908,
+          "k_mean_m2s2": 0.7471,
+          "nut_mean_m2s": 0.000577,
+          "p_min_coord": [
+            69.72,
+            19.18,
+            20.29
+          ],
+          "p_max_coord": [
+            69.41,
+            19.31,
+            20.21
+          ]
+        },
+        "I-C: Curva Vertical Parabolica (65-81.72 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "I-C: Curva Vertical Parabolica (65-81.72 m)",
+          "wet_faces": 4435,
+          "wet_area_m2": 7.842,
+          "p_min_kPa": -12.39,
+          "p_p01_kPa": -8.13,
+          "p_mean_kPa": 0.06,
+          "p_p95_kPa": 5.57,
+          "p_max_kPa": 11.09,
+          "total_normal_force_kN": 0.49,
+          "sigma_cav_p01_3631m": 0.456,
+          "sigma_cav_min_3631m": 0.421,
+          "k_mean_m2s2": 1.0689,
+          "nut_mean_m2s": 0.000605,
+          "p_min_coord": [
+            52.61,
+            26.4,
+            14.99
+          ],
+          "p_max_coord": [
+            46.67,
+            28.8,
+            11.51
+          ]
+        },
+        "I-D: Caida Inclinada y Expansion (81.72-87.23 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "I-D: Caida Inclinada y Expansion (81.72-87.23 m)",
+          "wet_faces": 1440,
+          "wet_area_m2": 2.208,
+          "p_min_kPa": -10.64,
+          "p_p01_kPa": -8.46,
+          "p_mean_kPa": 0.46,
+          "p_p95_kPa": 9.85,
+          "p_max_kPa": 36.19,
+          "total_normal_force_kN": 1.02,
+          "sigma_cav_p01_3631m": 0.454,
+          "sigma_cav_min_3631m": 0.436,
+          "k_mean_m2s2": 1.4817,
+          "nut_mean_m2s": 0.000683,
+          "p_min_coord": [
+            40.36,
+            31.35,
+            6.1
+          ],
+          "p_max_coord": [
+            38.87,
+            35.18,
+            3.23
+          ]
+        },
+        "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "II: Poza Disipadora USBR Tipo II (87.23-102.03 m)",
+          "wet_faces": 7089,
+          "wet_area_m2": 23.413,
+          "p_min_kPa": -41.06,
+          "p_p01_kPa": -8.6,
+          "p_mean_kPa": 2.0,
+          "p_p95_kPa": 13.1,
+          "p_max_kPa": 73.89,
+          "total_normal_force_kN": 46.9,
+          "sigma_cav_p01_3631m": 0.452,
+          "sigma_cav_min_3631m": 0.182,
+          "k_mean_m2s2": 1.4306,
+          "nut_mean_m2s": 0.000951,
+          "p_min_coord": [
+            38.57,
+            35.31,
+            3.15
+          ],
+          "p_max_coord": [
+            29.56,
+            35.93,
+            3.45
+          ]
+        },
+        "III-AB: Transicion y Recto Salida (102.03-109 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "III-AB: Transicion y Recto Salida (102.03-109 m)",
+          "wet_faces": 2463,
+          "wet_area_m2": 11.756,
+          "p_min_kPa": -2.96,
+          "p_p01_kPa": -1.26,
+          "p_mean_kPa": 2.04,
+          "p_p95_kPa": 7.54,
+          "p_max_kPa": 12.04,
+          "total_normal_force_kN": 24.02,
+          "sigma_cav_p01_3631m": 1.119,
+          "sigma_cav_min_3631m": 1.088,
+          "k_mean_m2s2": 0.3671,
+          "nut_mean_m2s": 0.00056,
+          "p_min_coord": [
+            22.71,
+            41.6,
+            3.7
+          ],
+          "p_max_coord": [
+            18.59,
+            43.32,
+            1.67
+          ]
+        },
+        "III-C: Curva Horizontal Salida (109-115.5 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "III-C: Curva Horizontal Salida (109-115.5 m)",
+          "wet_faces": 2157,
+          "wet_area_m2": 13.488,
+          "p_min_kPa": -2.59,
+          "p_p01_kPa": -1.61,
+          "p_mean_kPa": 4.9,
+          "p_p95_kPa": 17.68,
+          "p_max_kPa": 23.39,
+          "total_normal_force_kN": 66.03,
+          "sigma_cav_p01_3631m": 0.511,
+          "sigma_cav_min_3631m": 0.503,
+          "k_mean_m2s2": 0.4317,
+          "nut_mean_m2s": 0.000654,
+          "p_min_coord": [
+            16.26,
+            41.64,
+            1.33
+          ],
+          "p_max_coord": [
+            17.8,
+            43.52,
+            1.36
+          ]
+        },
+        "III-D: Tramo Recto Final (115.5-128.67 m)": {
+          "case_id": "M1_fina",
+          "patch": "paredes_canal",
+          "zone": "III-D: Tramo Recto Final (115.5-128.67 m)",
+          "wet_faces": 3457,
+          "wet_area_m2": 16.301,
+          "p_min_kPa": -6.68,
+          "p_p01_kPa": -1.68,
+          "p_mean_kPa": 2.81,
+          "p_p95_kPa": 10.79,
+          "p_max_kPa": 18.55,
+          "total_normal_force_kN": 45.79,
+          "sigma_cav_p01_3631m": 0.51,
+          "sigma_cav_min_3631m": 0.468,
+          "k_mean_m2s2": 0.4198,
+          "nut_mean_m2s": 0.000539,
+          "p_min_coord": [
+            0.97,
+            34.1,
+            0.41
+          ],
+          "p_max_coord": [
+            8.53,
+            38.12,
+            0.72
+          ]
+        }
+      }
+    }
+  },
+  "parabola_analytical_vs_3D": [
+    {
+      "s_m": 65.0,
+      "h_3D_m": 0.2807,
+      "U_3D_ms": 13.955,
+      "p_bed_mean_3D_Pa": -746.1,
+      "p_bed_min_3D_Pa": -6055.2,
+      "x_par_m": 0.0,
+      "R_curv_m": 36.634,
+      "cos_theta": 0.9701,
+      "p_hydro_cos_Pa": 2671.4,
+      "p_centrifugal_drop_Pa": 1492.2,
+      "p_analytical_Pa": 1179.3
+    },
+    {
+      "s_m": 66.0,
+      "h_3D_m": 0.2838,
+      "U_3D_ms": 13.949,
+      "p_bed_mean_3D_Pa": 1524.2,
+      "p_bed_min_3D_Pa": -2559.7,
+      "x_par_m": 0.967,
+      "R_curv_m": 37.427,
+      "cos_theta": 0.9632,
+      "p_hydro_cos_Pa": 2681.7,
+      "p_centrifugal_drop_Pa": 1475.4,
+      "p_analytical_Pa": 1206.3
+    },
+    {
+      "s_m": 67.0,
+      "h_3D_m": 0.2812,
+      "U_3D_ms": 14.034,
+      "p_bed_mean_3D_Pa": 1256.3,
+      "p_bed_min_3D_Pa": -4758.7,
+      "x_par_m": 1.926,
+      "R_curv_m": 38.307,
+      "cos_theta": 0.9558,
+      "p_hydro_cos_Pa": 2636.7,
+      "p_centrifugal_drop_Pa": 1445.8,
+      "p_analytical_Pa": 1190.9
+    },
+    {
+      "s_m": 68.0,
+      "h_3D_m": 0.2826,
+      "U_3D_ms": 14.117,
+      "p_bed_mean_3D_Pa": 1032.5,
+      "p_bed_min_3D_Pa": -3594.1,
+      "x_par_m": 2.878,
+      "R_curv_m": 39.272,
+      "cos_theta": 0.9479,
+      "p_hydro_cos_Pa": 2627.9,
+      "p_centrifugal_drop_Pa": 1434.1,
+      "p_analytical_Pa": 1193.8
+    },
+    {
+      "s_m": 69.0,
+      "h_3D_m": 0.2827,
+      "U_3D_ms": 14.192,
+      "p_bed_mean_3D_Pa": 1503.7,
+      "p_bed_min_3D_Pa": -4686.1,
+      "x_par_m": 3.822,
+      "R_curv_m": 40.323,
+      "cos_theta": 0.9396,
+      "p_hydro_cos_Pa": 2605.8,
+      "p_centrifugal_drop_Pa": 1412.1,
+      "p_analytical_Pa": 1193.7
+    },
+    {
+      "s_m": 70.0,
+      "h_3D_m": 0.2824,
+      "U_3D_ms": 14.335,
+      "p_bed_mean_3D_Pa": 1570.8,
+      "p_bed_min_3D_Pa": -6116.4,
+      "x_par_m": 4.757,
+      "R_curv_m": 41.458,
+      "cos_theta": 0.931,
+      "p_hydro_cos_Pa": 2579.1,
+      "p_centrifugal_drop_Pa": 1399.8,
+      "p_analytical_Pa": 1179.3
+    },
+    {
+      "s_m": 71.0,
+      "h_3D_m": 0.2851,
+      "U_3D_ms": 14.5,
+      "p_bed_mean_3D_Pa": 1147.9,
+      "p_bed_min_3D_Pa": -2489.6,
+      "x_par_m": 5.684,
+      "R_curv_m": 42.676,
+      "cos_theta": 0.922,
+      "p_hydro_cos_Pa": 2578.7,
+      "p_centrifugal_drop_Pa": 1404.6,
+      "p_analytical_Pa": 1174.1
+    },
+    {
+      "s_m": 72.0,
+      "h_3D_m": 0.2782,
+      "U_3D_ms": 14.649,
+      "p_bed_mean_3D_Pa": 828.6,
+      "p_bed_min_3D_Pa": -4273.0,
+      "x_par_m": 6.601,
+      "R_curv_m": 43.977,
+      "cos_theta": 0.9128,
+      "p_hydro_cos_Pa": 2491.2,
+      "p_centrifugal_drop_Pa": 1357.5,
+      "p_analytical_Pa": 1133.7
+    },
+    {
+      "s_m": 73.0,
+      "h_3D_m": 0.285,
+      "U_3D_ms": 14.813,
+      "p_bed_mean_3D_Pa": 325.4,
+      "p_bed_min_3D_Pa": -7610.5,
+      "x_par_m": 7.509,
+      "R_curv_m": 45.36,
+      "cos_theta": 0.9035,
+      "p_hydro_cos_Pa": 2525.9,
+      "p_centrifugal_drop_Pa": 1378.7,
+      "p_analytical_Pa": 1147.2
+    },
+    {
+      "s_m": 74.0,
+      "h_3D_m": 0.2856,
+      "U_3D_ms": 14.956,
+      "p_bed_mean_3D_Pa": 572.9,
+      "p_bed_min_3D_Pa": -3479.5,
+      "x_par_m": 8.408,
+      "R_curv_m": 46.824,
+      "cos_theta": 0.8939,
+      "p_hydro_cos_Pa": 2504.6,
+      "p_centrifugal_drop_Pa": 1364.3,
+      "p_analytical_Pa": 1140.2
+    },
+    {
+      "s_m": 75.0,
+      "h_3D_m": 0.2834,
+      "U_3D_ms": 15.136,
+      "p_bed_mean_3D_Pa": 477.7,
+      "p_bed_min_3D_Pa": -6913.4,
+      "x_par_m": 9.297,
+      "R_curv_m": 48.368,
+      "cos_theta": 0.8843,
+      "p_hydro_cos_Pa": 2458.6,
+      "p_centrifugal_drop_Pa": 1342.4,
+      "p_analytical_Pa": 1116.2
+    },
+    {
+      "s_m": 76.0,
+      "h_3D_m": 0.2875,
+      "U_3D_ms": 15.239,
+      "p_bed_mean_3D_Pa": 520.4,
+      "p_bed_min_3D_Pa": -4380.8,
+      "x_par_m": 10.177,
+      "R_curv_m": 49.991,
+      "cos_theta": 0.8746,
+      "p_hydro_cos_Pa": 2466.8,
+      "p_centrifugal_drop_Pa": 1335.5,
+      "p_analytical_Pa": 1131.3
+    },
+    {
+      "s_m": 77.0,
+      "h_3D_m": 0.2899,
+      "U_3D_ms": 15.435,
+      "p_bed_mean_3D_Pa": 600.0,
+      "p_bed_min_3D_Pa": -6319.8,
+      "x_par_m": 11.046,
+      "R_curv_m": 51.693,
+      "cos_theta": 0.8649,
+      "p_hydro_cos_Pa": 2459.8,
+      "p_centrifugal_drop_Pa": 1336.1,
+      "p_analytical_Pa": 1123.7
+    },
+    {
+      "s_m": 78.0,
+      "h_3D_m": 0.2872,
+      "U_3D_ms": 15.586,
+      "p_bed_mean_3D_Pa": 574.7,
+      "p_bed_min_3D_Pa": -8081.2,
+      "x_par_m": 11.907,
+      "R_curv_m": 53.472,
+      "cos_theta": 0.8552,
+      "p_hydro_cos_Pa": 2409.6,
+      "p_centrifugal_drop_Pa": 1304.7,
+      "p_analytical_Pa": 1104.8
+    },
+    {
+      "s_m": 79.0,
+      "h_3D_m": 0.2903,
+      "U_3D_ms": 15.741,
+      "p_bed_mean_3D_Pa": 527.8,
+      "p_bed_min_3D_Pa": -4534.9,
+      "x_par_m": 12.757,
+      "R_curv_m": 55.328,
+      "cos_theta": 0.8456,
+      "p_hydro_cos_Pa": 2408.0,
+      "p_centrifugal_drop_Pa": 1300.1,
+      "p_analytical_Pa": 1108.0
+    },
+    {
+      "s_m": 80.0,
+      "h_3D_m": 0.2917,
+      "U_3D_ms": 16.029,
+      "p_bed_mean_3D_Pa": 145.9,
+      "p_bed_min_3D_Pa": -4734.0,
+      "x_par_m": 13.598,
+      "R_curv_m": 57.26,
+      "cos_theta": 0.8359,
+      "p_hydro_cos_Pa": 2392.1,
+      "p_centrifugal_drop_Pa": 1308.9,
+      "p_analytical_Pa": 1083.3
+    },
+    {
+      "s_m": 81.0,
+      "h_3D_m": 0.2913,
+      "U_3D_ms": 16.153,
+      "p_bed_mean_3D_Pa": 902.7,
+      "p_bed_min_3D_Pa": -5874.9,
+      "x_par_m": 14.429,
+      "R_curv_m": 59.267,
+      "cos_theta": 0.8264,
+      "p_hydro_cos_Pa": 2361.6,
+      "p_centrifugal_drop_Pa": 1282.4,
+      "p_analytical_Pa": 1079.1
+    }
+  ]
+}

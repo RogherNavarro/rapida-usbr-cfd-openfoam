@@ -1,0 +1,75 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      nut;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// Paredes de hormigon rugoso: Ks = 0.002 m, Cs = 0.5
+// Parches abiertos (incluido tapa_canal): calculated uniform 0
+
+dimensions      [0 2 -1 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    base_canal
+    {
+        type            nutkRoughWallFunction;
+        Ks              uniform 0.002;
+        Cs              uniform 0.5;
+        value           uniform 0;
+    }
+
+    paredes_canal
+    {
+        type            nutkRoughWallFunction;
+        Ks              uniform 0.002;
+        Cs              uniform 0.5;
+        value           uniform 0;
+    }
+
+    entrada_agua
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+
+    entrada_aire
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+
+    salida_canal
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+
+    tapa_canal
+    {
+        type            calculated;
+        value           uniform 0;
+    }
+
+    backgroundBox
+    {
+        type            nutkRoughWallFunction;
+        Ks              uniform 0.002;
+        Cs              uniform 0.5;
+        value           uniform 0;
+    }
+}
+
+// ************************************************************************* //

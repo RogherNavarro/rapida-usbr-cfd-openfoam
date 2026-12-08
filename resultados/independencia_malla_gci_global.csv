@@ -1,0 +1,15 @@
+qoi,unit,M3_gruesa,M2_media,M1_fina,r32,r21,R_ratio,regime,p_apparent,p_used,phi_ext_21,ea21_pct,ea32_pct,e_ext21_pct,GCI_fine21_pct
+I-A: Codo Sup. tirante máx. (s=6.5 m),m,0.97,0.9747,1.0141,2.0,2.0,8.383,Divergencia monotonica local,,2.0,1.0272,3.885,0.482,1.279,1.619
+I-B: Rápida Fin Tramo 1 velocidad (s=40.0 m),m/s,11.883,12.05,12.182,2.0,2.0,0.7904,Convergencia monotonica,0.339,1.0,12.314,1.084,1.386,1.072,1.354
+I-B: Rápida P.C. velocidad (s=65.0 m),m/s,13.632,13.605,13.955,2.0,2.0,-12.963,Oscilacion divergente,,2.0,14.0717,2.508,0.198,0.829,1.045
+I-C: Curva Parabólica velocidad P.T. (s=81.7 m),m/s,16.209,16.381,16.213,2.0,2.0,-0.9767,Convergencia oscilatoria,,2.0,16.157,1.036,1.05,0.347,0.432
+I-C: Curva Parabólica presión mín. solera,kPa,-27.53,-26.46,-15.46,2.0,2.0,10.2804,Divergencia monotonica local,,2.0,-11.7933,71.151,4.044,31.091,29.646
+I-D: Pie rápida velocidad media (s=87.2 m),m/s,15.143,15.255,15.36,2.0,2.0,0.9375,Convergencia monotonica,0.093,1.0,15.465,0.684,0.734,0.679,0.854
+II: Poza USBR II tirante medio (s=88.5-100.8 m),m,0.3344,0.3871,0.4158,2.0,2.0,0.5462,Convergencia monotonica,0.873,0.873,0.4505,6.922,13.616,7.691,10.414
+II: Poza USBR II velocidad zona rodillo (s=93-100.8 m),m/s,8.7378,8.7678,8.0489,2.0,2.0,-23.963,Oscilacion divergente,,2.0,7.8093,8.932,0.342,3.069,3.721
+II: Poza USBR II disipación de energía ΔH,m,12.358,13.405,13.332,2.0,2.0,-0.0697,Convergencia oscilatoria,3.842,2.0,13.3077,0.548,7.811,0.183,0.228
+II: Poza USBR II presión máx. dados Detalle B,kPa,110.88,171.94,139.38,2.0,2.0,-0.5332,Convergencia oscilatoria,0.907,0.907,102.1816,23.361,35.512,36.404,33.361
+II: Poza USBR II presión mín. dados Detalle B,kPa,-175.97,-139.39,-134.23,2.0,2.0,0.1411,Convergencia monotonica,2.826,2.826,-133.3826,3.844,26.243,0.635,0.789
+III-C: Curva Salida tirante máx. (s=112.5 m),m,1.5389,1.414,1.5378,2.0,2.0,-0.9912,Convergencia oscilatoria,,2.0,1.5791,8.05,8.833,2.613,3.354
+III-C: Curva Salida velocidad media (s=112.5 m),m/s,8.676,8.243,8.239,2.0,2.0,0.0092,Convergencia monotonica,6.758,2.0,8.2377,0.049,5.253,0.016,0.02
+III-C: Curva Salida fuerza en muros (paredes_canal),kN,69.28,52.78,66.03,2.0,2.0,-0.803,Convergencia oscilatoria,0.316,1.0,79.28,20.067,31.262,16.713,25.083

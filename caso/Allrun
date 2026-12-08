@@ -1,0 +1,133 @@
+#!/bin/bash
+cd "${0%/*}" || exit 1
+# Deteccion automatica de OpenFOAM ESI (v2606 / v2512 o superior instalada)
+if [ -z "${WM_PROJECT_DIR:-}" ]; then
+    for rc in \
+        /usr/lib/openfoam/openfoam2606/etc/bashrc \
+        /usr/lib/openfoam/openfoam2512/etc/bashrc \
+        /opt/openfoam2606/etc/bashrc \
+        /opt/openfoam2512/etc/bashrc \
+        /usr/lib/openfoam/openfoam*/etc/bashrc \
+        /opt/openfoam*/etc/bashrc; do
+        if [ -f "$rc" ]; then
+            # shellcheck disable=SC1090
+            source "$rc"
+            break
+        fi
+    done
+fi
+. "${WM_PROJECT_DIR:?ERROR: No se detecto OpenFOAM ESI instalado}"/bin/tools/RunFunctions
+
+# Evitar sobre-suscripcion de hilos en servidores 32 vCPU / 16 cores fisicos
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+
+# ====================================================================
+#  Allrun v2 para RunPod (32 vCPU = 16 nucleos fisicos @ 5 GHz, 64 GB)
+#  Caso: 03_caso_malla_fina_v2
+#  Nota: Se usan NPROCS=16 nucleos fisicos (NO 32 hilos SMT).
+# ====================================================================
+NPROCS=${NPROCS:-16}
+LOG=log.interFoam.v2
+SRC=${SRC:-"../02_caso_malla_media_v2"}
+
+ultimoTiempo() {
+    find "${1:-.}" -maxdepth 1 -type d -printf '%f\n' 2>/dev/null \
+      | grep -E '^[0-9]+([.][0-9]+)?$' | sort -g | tail -1
+}
+
+# 0) Esperar si hay otro mallado activo en el mismo nodo
+ESPERA=0
+while pgrep -x snappyHexMesh >/dev/null 2>&1 || pgrep -x blockMesh >/dev/null 2>&1; do
+    [ $((ESPERA % 600)) -eq 0 ] && echo ">>> Mallado en curso; esperando ($((ESPERA/60)) min)"
+    sleep 60; ESPERA=$((ESPERA+60))
+    [ "$ESPERA" -gt 21600 ] && { echo ">>> ERROR: mallado bloqueado >6h"; exit 3; }
+done
+
+# 1) Mallado si aun no existe constant/polyMesh
+if [ ! -d constant/polyMesh ]; then
+    ./Allmesh || exit 1
+fi
+
+T0=$(ultimoTiempo .)
+TP=$(ultimoTiempo processor0)
+ULT=${T0:-0}
+if [ -n "$TP" ] && awk "BEGIN{exit !($TP > $ULT)}"; then ULT=$TP; fi
+[ -z "$ULT" ] && ULT=0
+
+# 2) Inicializacion limpia en t=0 o warm-start seguro v2 -> v2
+if awk "BEGIN{exit !($ULT <= 0)}"; then
+    rm -rf 0 processor*
+    cp -r 0.orig 0
+
+    if [ -n "$SRC" ]; then
+        if [ ! -f "$SRC/constant/triSurface/entrada_agua.stl" ]; then
+            echo ">>> ERROR: '$SRC' no es un caso v2 corregido (falta entrada_agua.stl)."
+            echo ">>> PROHIBIDO heredar campos de corridas v1 con fuga de caudal."
+            exit 2
+        fi
+        TS=$(ultimoTiempo "$SRC")
+        if [ -z "$TS" ] || ! awk "BEGIN{exit !($TS > 1)}"; then
+            echo ">>> ERROR: '$SRC' no tiene resultados avanzados (ultimo tiempo TS=${TS:-ninguno})."
+            exit 2
+        fi
+        echo ">>> Warm-start v2: mapFields desde $SRC en t = $TS"
+        if ! runApplication -a mapFields "$SRC" -sourceTime "$TS" -consistent; then
+            echo ">>> ERROR: mapFields fallo. Se detiene para no corromper el caso."
+            exit 1
+        fi
+        # CRITICO: borrar flujos de cara interpolados para recalcularlos limpios en nueva malla
+        rm -f 0/phi 0/phi.gz 0/alphaPhi0.water 0/alphaPhi0.water.gz
+        for f in U p_rgh alpha.water k omega nut; do
+            [ -e "0/$f" ] || [ -e "0/$f.gz" ] || { echo ">>> ERROR: falta 0/$f tras mapFields"; exit 1; }
+        done
+        foamDictionary -entry deltaT -set 1e-5 system/controlDict
+        echo ">>> mapFields OK (phi limpiado, deltaT inicial=1e-5)"
+    else
+        echo ">>> Arranque limpio en frio v2 (setFields desde t=0)"
+        runApplication -a setFields
+    fi
+    foamDictionary -entry startFrom -set startTime system/controlDict
+    : > "$LOG"
+else
+    echo ">>> Reanudando desde t = $ULT (raiz=${T0:--}, proc0=${TP:--})"
+    foamDictionary -entry startFrom -set latestTime system/controlDict
+fi
+
+# 3) Descomposicion en NPROCS nucleos fisicos (por defecto 16)
+foamDictionary -entry numberOfSubdomains -set "$NPROCS" system/decomposeParDict
+NDOM=$(ls -d processor* 2>/dev/null | wc -l)
+if [ "$NDOM" -eq "$NPROCS" ] && awk "BEGIN{exit !($ULT > 0)}"; then
+    echo ">>> Ya existen $NDOM subdominios: se reanuda sin re-descomponer"
+else
+    [ -f log.decomposePar ] && mv -f log.decomposePar log.decomposePar.prev
+    runApplication -a decomposePar -force -latestTime
+fi
+
+# 4) Prueba automatica de afinidad MPI en contenedor RunPod (Docker/cgroup)
+export OMPI_ALLOW_RUN_AS_ROOT=1
+export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1
+export OMPI_MCA_hwloc_base_binding_policy=none
+
+echo ">>> Ejecutando interFoam con $NPROCS ranks fijados a nucleos fisicos (rankpin) | Log: $LOG"
+echo ">>> Verificacion en vivo: grep -E 'caudalAgua|Time =' $LOG | tail -20"
+
+mpirun --allow-run-as-root --bind-to none -np "$NPROCS" /workspace/scripts/rankpin interFoam -parallel >> "$LOG" 2>&1
+RC=$?
+echo ">>> interFoam finalizo con codigo $RC"
+if [ "$RC" -ne 0 ]; then
+    echo ">>> interFoam FALLO (codigo $RC). Se conservan processor*/; puedes reanudar."
+    exit "$RC"
+fi
+
+# 5) Reconstruccion de campos para ParaView
+if [ -d processor0 ]; then
+    [ -f log.reconstructPar ] && mv -f log.reconstructPar log.reconstructPar.prev
+    if ! runApplication -a reconstructPar; then
+        echo ">>> ERROR en reconstructPar (se conservan processor*/)"
+        exit 1
+    fi
+fi
+touch canal.foam
+echo ">>> FIN 03_caso_malla_fina_v2"

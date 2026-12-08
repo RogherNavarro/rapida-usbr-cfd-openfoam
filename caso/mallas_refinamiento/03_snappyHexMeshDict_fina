@@ -1,0 +1,212 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      snappyHexMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// MALLA FINA V2 (POR DEFECTO EN system/snappyHexMeshDict):
+// - entrada_agua refinada a Nivel 3 (6.25 cm -> ~14 celdas verticales sobre y0=0.8646 m)
+// - Dados disipadores fijos en Nivel 4 (3.125 cm)
+// - cajaPoza: Nivel 3 (6.25 cm), cajaCurvaParabolica: Nivel 2 (12.5 cm)
+// - Control estricto de skewness (<= 3.5) y no ortogonalidad (<= 65°)
+
+castellatedMesh true;
+snap            true;
+addLayers       false;
+
+geometry
+{
+    base_canal
+    {
+        type triSurfaceMesh;
+        file "base_canal.stl";
+    }
+    paredes_canal
+    {
+        type triSurfaceMesh;
+        file "paredes_canal.stl";
+    }
+    tapa_canal
+    {
+        type triSurfaceMesh;
+        file "tapa_canal.stl";
+    }
+    entrada_agua
+    {
+        type triSurfaceMesh;
+        file "entrada_agua.stl";
+    }
+    entrada_aire
+    {
+        type triSurfaceMesh;
+        file "entrada_aire.stl";
+    }
+    salida_canal
+    {
+        type triSurfaceMesh;
+        file "salida_canal.stl";
+    }
+
+    cajaPoza
+    {
+        type searchableBox;
+        min (27.0 30.0 2.8);
+        max (41.0 40.0 11.2);
+    }
+
+    cajaCurvaParabolica
+    {
+        type searchableBox;
+        min (40.0 24.0 3.0);
+        max (62.0 36.0 19.0);
+    }
+}
+
+castellatedMeshControls
+{
+    maxLocalCells       2000000;
+    maxGlobalCells      8000000;
+    minRefinementCells  10;
+    maxLoadUnbalance    0.10;
+    nCellsBetweenLevels 2;
+
+    features
+    (
+        {
+            file  "base_canal.eMesh";
+            level 4;
+        }
+        {
+            file  "paredes_canal.eMesh";
+            level 3;
+        }
+        {
+            file  "tapa_canal.eMesh";
+            level 2;
+        }
+        {
+            file  "entrada_agua.eMesh";
+            level 3;
+        }
+        {
+            file  "entrada_aire.eMesh";
+            level 2;
+        }
+        {
+            file  "salida_canal.eMesh";
+            level 3;
+        }
+    );
+
+    refinementSurfaces
+    {
+        base_canal
+        {
+            level (2 4);
+            patchInfo { type wall; }
+        }
+        paredes_canal
+        {
+            level (2 2);
+            patchInfo { type wall; }
+        }
+        tapa_canal
+        {
+            level (1 1);
+            patchInfo { type patch; }
+        }
+        entrada_agua
+        {
+            level (3 3);
+            patchInfo { type patch; }
+        }
+        entrada_aire
+        {
+            level (2 2);
+            patchInfo { type patch; }
+        }
+        salida_canal
+        {
+            level (2 2);
+            patchInfo { type patch; }
+        }
+    }
+
+    resolveFeatureAngle 30;
+
+    refinementRegions
+    {
+        cajaPoza
+        {
+            mode inside;
+            levels ((1E15 3));
+        }
+        cajaCurvaParabolica
+        {
+            mode inside;
+            levels ((1E15 2));
+        }
+    }
+
+    locationInMesh (115.013 1.371 32.457);
+    allowFreeStandingZoneFaces true;
+}
+
+snapControls
+{
+    nSmoothPatch            3;
+    tolerance               2.0;
+    nSolveIter              30;
+    nRelaxIter              5;
+    nFeatureSnapIter        10;
+    implicitFeatureSnap     false;
+    explicitFeatureSnap     true;
+    multiRegionFeatureSnap  true;
+}
+
+addLayersControls
+{
+    relativeSizes             true;
+    layers                    {}
+    expansionRatio            1.2;
+    finalLayerThickness       0.3;
+    minThickness              0.1;
+    nGrow                     0;
+    featureAngle              60;
+    slipFeatureAngle          30;
+    nRelaxIter                3;
+    nSmoothSurfaceNormals     1;
+    nSmoothNormals            3;
+    nSmoothThickness          10;
+    maxFaceThicknessRatio     0.5;
+    maxThicknessToMedialRatio 0.3;
+    minMedianAxisAngle        90;
+    nBufferCellsNoExtrude     0;
+    nLayerIter                50;
+}
+
+meshQualityControls
+{
+    #includeEtc "caseDicts/meshQualityDict"
+
+    maxNonOrtho         65;
+    maxBoundarySkewness 3.5;
+    maxInternalSkewness 3.5;
+
+    nSmoothScale        4;
+    errorReduction      0.75;
+}
+
+debug 0;
+mergeTolerance 1e-6;
+
+// ************************************************************************* //

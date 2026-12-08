@@ -1,0 +1,7 @@
+modelo,dimension,elementos_celdas,resolucion_rapida_m,resolucion_poza_m,resolucion_dados_m,tiempo_calculo,enfoque_dominio
+Iber 2D — Malla 1,2D (SWE promediado en Z),1032,0.500,0.500 (sin dados 3D),No resueltos,~1 min (PC),Estructura completa (128.67 m)
+Iber 2D — Malla 2,2D (SWE promediado en Z),2064,0.250,0.250 (sin dados 3D),No resueltos,~1-2 min (PC),Estructura completa (128.67 m)
+Iber 2D — Malla 3 (Fina),2D (SWE promediado en Z),8256,0.125,0.125 (sin dados 3D),No resueltos,~3 min (PC),Estructura completa (128.67 m)
+OpenFOAM 3D — Malla 1 (Gruesa v3),3D (RANS + VOF),286924,0.500 (entrada_agua 0.125),"0.250 (Nivel 1, parabola 0.25)",0.03125 (Nivel 4 fijo),3.75 h (16 cores @ 5 GHz),Estructura completa v3 (+4.20 m techo)
+OpenFOAM 3D — Malla 2 (Media v3),3D (RANS + VOF),497693,0.250 (entrada_agua 0.125),"0.125 (Nivel 2, parabola 0.25)",0.03125 (Nivel 4 fijo),"1.62 h (16 cores, maxCo 2.5)",Estructura completa v3 (+4.20 m techo)
+OpenFOAM 3D — Malla 3 (Fina v3),3D (RANS + VOF),1874394,0.125 sup / 0.50 núcleo (entrada_agua 0.0625),"0.0625 (Nivel 3, parabola 0.125)",0.03125 (Nivel 4 fijo),"3.85 h (16 cores, maxCo 3.0-6.5)",Estructura completa v3 (+4.20 m techo)

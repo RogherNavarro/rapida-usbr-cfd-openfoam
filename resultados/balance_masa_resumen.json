@@ -1,0 +1,242 @@
+{
+  "M3_gruesa": {
+    "steady_window_s": [
+      16.0,
+      20.0
+    ],
+    "Q_water_in_mean_m3s": 7.4,
+    "Q_water_salida_mean_m3s": 7.2743,
+    "Q_water_tapa_mean_m3s": 0.0015,
+    "Q_water_total_out_mean_m3s": 7.2757,
+    "dVw_dt_steady_m3s": -0.0307,
+    "water_balance_closure_err_pct": 2.09,
+    "Q_phi_salida_mean_m3s": 51.2546,
+    "mixture_balance_err_mean_pct": 0.00438,
+    "mixture_balance_err_max_pct": 0.00703,
+    "water_volume_series": [
+      {
+        "time_s": 0.0,
+        "water_volume_m3": 10.3716
+      },
+      {
+        "time_s": 5.0,
+        "water_volume_m3": 43.7449
+      },
+      {
+        "time_s": 10.0,
+        "water_volume_m3": 80.4291
+      },
+      {
+        "time_s": 15.0,
+        "water_volume_m3": 104.3994
+      },
+      {
+        "time_s": 16.0,
+        "water_volume_m3": 105.7826
+      },
+      {
+        "time_s": 17.0,
+        "water_volume_m3": 105.982
+      },
+      {
+        "time_s": 18.0,
+        "water_volume_m3": 106.0402
+      },
+      {
+        "time_s": 19.0,
+        "water_volume_m3": 105.1906
+      },
+      {
+        "time_s": 20.0,
+        "water_volume_m3": 105.6597
+      }
+    ],
+    "tapa_overtopping_zones_end": {
+      "Entrada y Codo Superior (X=105-119 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Rapida Tramos 1-4 (X=42-105 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Poza Disipadora USBR II (X=27-42 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0005,
+        "Q_z_est_m3s": 0.002
+      },
+      "Transicion y Curva Salida (X=10-27 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Tramo Recto Final (X=0-10 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0001,
+        "Q_z_est_m3s": 0.0
+      }
+    }
+  },
+  "M2_media": {
+    "steady_window_s": [
+      11.0,
+      15.0
+    ],
+    "Q_water_in_mean_m3s": 7.4,
+    "Q_water_salida_mean_m3s": 6.4903,
+    "Q_water_tapa_mean_m3s": 0.401,
+    "Q_water_total_out_mean_m3s": 6.8912,
+    "dVw_dt_steady_m3s": 0.8137,
+    "water_balance_closure_err_pct": 4.12,
+    "Q_phi_salida_mean_m3s": 53.9324,
+    "mixture_balance_err_mean_pct": 0.08417,
+    "mixture_balance_err_max_pct": 0.18089,
+    "water_volume_series": [
+      {
+        "time_s": 0.0,
+        "water_volume_m3": 107.6359
+      },
+      {
+        "time_s": 3.0,
+        "water_volume_m3": 105.864
+      },
+      {
+        "time_s": 6.0,
+        "water_volume_m3": 105.1638
+      },
+      {
+        "time_s": 9.0,
+        "water_volume_m3": 104.9812
+      },
+      {
+        "time_s": 11.0,
+        "water_volume_m3": 104.9242
+      },
+      {
+        "time_s": 12.0,
+        "water_volume_m3": 105.3211
+      },
+      {
+        "time_s": 13.0,
+        "water_volume_m3": 106.193
+      },
+      {
+        "time_s": 14.0,
+        "water_volume_m3": 107.4455
+      },
+      {
+        "time_s": 15.0,
+        "water_volume_m3": 108.1792
+      }
+    ],
+    "tapa_overtopping_zones_end": {
+      "Entrada y Codo Superior (X=105-119 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Rapida Tramos 1-4 (X=42-105 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": -0.0
+      },
+      "Poza Disipadora USBR II (X=27-42 m)": {
+        "wet_faces_alpha_gt_0_1": 31,
+        "max_alpha": 0.4135,
+        "Q_z_est_m3s": 0.3822
+      },
+      "Transicion y Curva Salida (X=10-27 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0008,
+        "Q_z_est_m3s": 0.0007
+      },
+      "Tramo Recto Final (X=0-10 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0003,
+        "Q_z_est_m3s": 0.0003
+      }
+    }
+  },
+  "M1_fina": {
+    "steady_window_s": [
+      11.0,
+      15.0
+    ],
+    "Q_water_in_mean_m3s": 7.4,
+    "Q_water_salida_mean_m3s": 7.2443,
+    "Q_water_tapa_mean_m3s": 0.0017,
+    "Q_water_total_out_mean_m3s": 7.246,
+    "dVw_dt_steady_m3s": 0.166,
+    "water_balance_closure_err_pct": 0.16,
+    "Q_phi_salida_mean_m3s": 41.4218,
+    "mixture_balance_err_mean_pct": 0.12751,
+    "mixture_balance_err_max_pct": 0.20565,
+    "water_volume_series": [
+      {
+        "time_s": 0.0,
+        "water_volume_m3": 110.4853
+      },
+      {
+        "time_s": 3.0,
+        "water_volume_m3": 111.3669
+      },
+      {
+        "time_s": 6.0,
+        "water_volume_m3": 110.1781
+      },
+      {
+        "time_s": 9.0,
+        "water_volume_m3": 107.2096
+      },
+      {
+        "time_s": 11.0,
+        "water_volume_m3": 108.8933
+      },
+      {
+        "time_s": 12.0,
+        "water_volume_m3": 109.1433
+      },
+      {
+        "time_s": 13.0,
+        "water_volume_m3": 109.4054
+      },
+      {
+        "time_s": 14.0,
+        "water_volume_m3": 109.1611
+      },
+      {
+        "time_s": 15.0,
+        "water_volume_m3": 109.5572
+      }
+    ],
+    "tapa_overtopping_zones_end": {
+      "Entrada y Codo Superior (X=105-119 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Rapida Tramos 1-4 (X=42-105 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0,
+        "Q_z_est_m3s": 0.0
+      },
+      "Poza Disipadora USBR II (X=27-42 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0017,
+        "Q_z_est_m3s": 0.0008
+      },
+      "Transicion y Curva Salida (X=10-27 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0004,
+        "Q_z_est_m3s": 0.0001
+      },
+      "Tramo Recto Final (X=0-10 m)": {
+        "wet_faces_alpha_gt_0_1": 0,
+        "max_alpha": 0.0006,
+        "Q_z_est_m3s": 0.0001
+      }
+    }
+  }
+}

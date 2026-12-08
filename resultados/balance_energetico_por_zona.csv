@@ -1,0 +1,19 @@
+case_id,zone,s_range_m,H_in_m,H_out_m,dH_m,share_of_total_dH_pct,eta_dissipation_pct,alpha_coriolis_mean,beta_boussinesq_mean,U_sec_max_ms,k_mean_zone
+M3_gruesa,I-A: Entrada y Codo Superior,3.00-15.00,33.797,33.512,0.285,1.0,6.13,1.024,1.009,2.348,0.195
+M3_gruesa,I-B: Tramos Lineales 1-2,15.00-65.00,33.512,27.288,6.224,21.74,37.48,1.05,1.018,3.569,0.7065
+M3_gruesa,I-C: Curva Vertical Parabolica,65.00-81.72,27.288,22.283,5.005,17.48,26.66,1.041,1.015,9.703,1.3583
+M3_gruesa,I-D: Caida y Expansion,81.72-87.23,22.283,19.464,2.819,9.85,14.74,1.066,1.023,11.979,2.2392
+M3_gruesa,II: Poza Disipadora USBR II,87.23-102.03,19.464,7.106,12.358,43.16,78.99,1.386,1.122,6.603,2.1829
+M3_gruesa,III: Canal Salida y Curva,102.03-128.00,7.106,5.164,1.942,6.78,27.51,1.144,1.051,4.01,0.7622
+M2_media,I-A: Entrada y Codo Superior,3.00-15.00,33.791,33.491,0.3,1.04,6.47,1.025,1.009,2.337,0.1812
+M2_media,I-B: Tramos Lineales 1-2,15.00-65.00,33.491,27.365,6.126,21.16,36.93,1.054,1.02,3.548,0.7481
+M2_media,I-C: Curva Vertical Parabolica,65.00-81.72,27.365,22.464,4.901,16.93,26.0,1.05,1.018,9.724,1.328
+M2_media,I-D: Caida y Expansion,81.72-87.23,22.464,20.055,2.409,8.32,12.48,1.096,1.033,12.01,1.7103
+M2_media,II: Poza Disipadora USBR II,87.23-102.03,20.055,6.65,13.405,46.3,82.56,1.561,1.179,7.103,2.6543
+M2_media,III: Canal Salida y Curva,102.03-128.00,6.65,4.836,1.814,6.26,27.47,1.171,1.06,3.825,0.7857
+M1_fina,I-A: Entrada y Codo Superior,3.00-15.00,33.783,33.518,0.265,0.9,5.72,1.023,1.008,2.356,0.1918
+M1_fina,I-B: Tramos Lineales 1-2,15.00-65.00,33.518,27.155,6.363,21.67,38.3,1.031,1.012,3.55,0.6326
+M1_fina,I-C: Curva Vertical Parabolica,65.00-81.72,27.155,22.157,4.998,17.02,26.81,1.016,1.006,9.581,0.9858
+M1_fina,I-D: Caida y Expansion,81.72-87.23,22.157,19.427,2.73,9.3,14.37,1.052,1.019,12.04,1.4228
+M1_fina,II: Poza Disipadora USBR II,87.23-102.03,19.427,6.095,13.332,45.4,85.42,1.646,1.194,6.566,2.6847
+M1_fina,III: Canal Salida y Curva,102.03-128.00,6.095,4.42,1.675,5.7,27.69,1.107,1.039,3.631,0.5555

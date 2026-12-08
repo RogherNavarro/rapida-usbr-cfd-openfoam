@@ -1,0 +1,104 @@
+{
+  "M3_gruesa": {
+    "time_s": 20.0,
+    "wet_faces_in_poza": 12455,
+    "p_min_Pa": -175968.0,
+    "p_min_coord": [
+      37.618,
+      33.204,
+      3.138
+    ],
+    "p_p01_Pa": -51929.7,
+    "p_p05_Pa": -16221.4,
+    "p_mean_Pa": 7566.6,
+    "p_p95_Pa": 47003.0,
+    "p_max_Pa": 110883.0,
+    "p_max_coord": [
+      37.64,
+      32.579,
+      3.156
+    ],
+    "blocks_p_min_Pa": -175968.0,
+    "blocks_p_max_Pa": 110883.0,
+    "floor_p_min_Pa": -83603.0,
+    "floor_p_max_Pa": 85316.4,
+    "sill_p_min_Pa": 1572.1,
+    "sill_p_max_Pa": 8034.6,
+    "p_atm_3631m_Pa": 64661.0,
+    "p_vapor_15C_Pa": 1705.0,
+    "p_abs_min_3631m_Pa": -111307.0,
+    "sigma_cav_3631m_V15_5": -0.941,
+    "sigma_cav_3631m_V19_7": -0.58,
+    "sigma_cav_sealevel_V15_5": -0.636,
+    "nut_mean_wet": 0.001063,
+    "k_mean_wet": 1.8978
+  },
+  "M2_media": {
+    "time_s": 15.0,
+    "wet_faces_in_poza": 14027,
+    "p_min_Pa": -139392.0,
+    "p_min_coord": [
+      37.618,
+      33.204,
+      3.138
+    ],
+    "p_p01_Pa": -33984.2,
+    "p_p05_Pa": -9027.2,
+    "p_mean_Pa": 8396.0,
+    "p_p95_Pa": 49030.8,
+    "p_max_Pa": 171940.0,
+    "p_max_coord": [
+      29.587,
+      36.063,
+      3.359
+    ],
+    "blocks_p_min_Pa": -139392.0,
+    "blocks_p_max_Pa": 106483.0,
+    "floor_p_min_Pa": -53466.2,
+    "floor_p_max_Pa": 171940.0,
+    "sill_p_min_Pa": 3872.6,
+    "sill_p_max_Pa": 8817.5,
+    "p_atm_3631m_Pa": 64661.0,
+    "p_vapor_15C_Pa": 1705.0,
+    "p_abs_min_3631m_Pa": -74731.0,
+    "sigma_cav_3631m_V15_5": -0.636,
+    "sigma_cav_3631m_V19_7": -0.393,
+    "sigma_cav_sealevel_V15_5": -0.331,
+    "nut_mean_wet": 0.001062,
+    "k_mean_wet": 1.7637
+  },
+  "M1_fina": {
+    "time_s": 15.0,
+    "wet_faces_in_poza": 19407,
+    "p_min_Pa": -134234.0,
+    "p_min_coord": [
+      37.618,
+      33.204,
+      3.138
+    ],
+    "p_p01_Pa": -27602.4,
+    "p_p05_Pa": -8418.3,
+    "p_mean_Pa": 6448.7,
+    "p_p95_Pa": 40237.3,
+    "p_max_Pa": 139384.0,
+    "p_max_coord": [
+      29.65,
+      36.208,
+      3.516
+    ],
+    "blocks_p_min_Pa": -134234.0,
+    "blocks_p_max_Pa": 71709.8,
+    "floor_p_min_Pa": -68705.4,
+    "floor_p_max_Pa": 139384.0,
+    "sill_p_min_Pa": 3479.9,
+    "sill_p_max_Pa": 15174.8,
+    "p_atm_3631m_Pa": 64661.0,
+    "p_vapor_15C_Pa": 1705.0,
+    "p_abs_min_3631m_Pa": -69573.0,
+    "sigma_cav_3631m_V15_5": -0.593,
+    "sigma_cav_3631m_V19_7": -0.366,
+    "sigma_cav_sealevel_V15_5": -0.288,
+    "nut_mean_wet": 0.001028,
+    "k_mean_wet": 1.7231
+  }
+}

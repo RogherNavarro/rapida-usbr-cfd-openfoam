@@ -1,0 +1,146 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2512                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+FoamFile
+{
+    version         2;
+    format          ascii;
+    class           dictionary;
+    object          controlDict;
+}
+
+application     interFoam;
+
+startFrom       startTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         15;
+
+deltaT          1e-05;
+
+writeControl    adjustableRunTime;
+
+writeInterval   0.1;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+
+writePrecision  6;
+
+writeCompression on;
+
+timeFormat      general;
+
+timePrecision   6;
+
+runTimeModifiable yes;
+
+adjustTimeStep  yes;
+
+maxCo           3.5;
+
+maxAlphaCo      2.8;
+
+maxDeltaT       0.01;
+
+functions
+{
+    caudalAguaEntrada
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      patch;
+        name            entrada_agua;
+        operation       sum;
+        fields          ( alphaPhi0.water );
+    }
+    caudalAguaEntradaAire
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      patch;
+        name            entrada_aire;
+        operation       sum;
+        fields          ( alphaPhi0.water );
+    }
+    caudalAguaTapa
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      patch;
+        name            tapa_canal;
+        operation       sum;
+        fields          ( alphaPhi0.water );
+    }
+    caudalAguaSalida
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      patch;
+        name            salida_canal;
+        operation       sum;
+        fields          ( alphaPhi0.water );
+    }
+    caudalMezclaSalida
+    {
+        type            surfaceFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      patch;
+        name            salida_canal;
+        operation       sum;
+        fields          ( phi );
+    }
+    volumenAguaDominio
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        writeControl    timeStep;
+        writeInterval   50;
+        log             true;
+        writeFields     false;
+        regionType      all;
+        operation       volIntegrate;
+        fields          ( alpha.water );
+    }
+    probesControl
+    {
+        type            probes;
+        libs            ( "libsampling.so" );
+        writeControl    timeStep;
+        writeInterval   10;
+        fields          ( p_rgh U alpha.water );
+        probeLocations  ( ( 118 1.45 32.3 ) ( 81.9 15.07 23.35 ) ( 40.5 32.85 5.7 ) ( 38 34 3.2 ) ( 34 35.6 3.2 ) ( 29.5 37.35 3.35 ) ( 19 42 2.25 ) ( 112 1.85 31.35 ) ( 50 28.78 13.35 ) ( 36 34.8 3.12 ) ( 15 42.28 1.32 ) );
+    }
+}
+
+
+// ************************************************************************* //

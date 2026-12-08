@@ -1,0 +1,43 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      setFieldsDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// Inicializa el colchon de agua inicial junto a la entrada (X: 115..119 m)
+// hasta Z = 32.9175 m (y0 = 0.8646 m), con velocidad y turbulencia de diseno
+// para evitar choque numerico en t = 0 s.
+
+defaultFieldValues
+(
+    volScalarFieldValue alpha.water 0
+    volVectorFieldValue U (0 0 0)
+    volScalarFieldValue k 1e-4
+    volScalarFieldValue omega 1.0
+);
+
+regions
+(
+    boxToCell
+    {
+        box (115.0 0.0 31.5) (119.0 4.0 32.9175);
+        fieldValues
+        (
+            volScalarFieldValue alpha.water 1
+            volVectorFieldValue U (-4.2352 -0.6139 0)
+            volScalarFieldValue k 0.0687
+            volScalarFieldValue omega 3.7
+        );
+    }
+);
+
+// ************************************************************************* //

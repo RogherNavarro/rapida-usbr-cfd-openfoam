@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+processor*/
+constant/polyMesh/
+*.tar.zst
+*.tar.gz
+*.foam

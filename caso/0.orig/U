@@ -1,0 +1,73 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    location    "0";
+    object      U;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// ====================================================================
+//  CASO V2 CORREGIDO: ENTRADA DIVIDIDA (AGUA + AIRE) Y TECHO ELEVADO
+//  - entrada_agua: A = 2.00 m x 0.8646 m = 1.7292 m2
+//  - Caudal neto Q = 7.40 m3/s -> V0 = 4.2794 m/s
+//  - Vector normal hacia el interior del canal: (-0.9897, -0.1435, 0)
+//  - Velocidad de diseno en agua: (-4.2352, -0.6139, 0) m/s
+// ====================================================================
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform (0 0 0);
+
+boundaryField
+{
+    base_canal
+    {
+        type            noSlip;
+    }
+
+    paredes_canal
+    {
+        type            noSlip;
+    }
+
+    entrada_agua
+    {
+        type                flowRateInletVelocity;
+        volumetricFlowRate  7.40;
+        extrapolateProfile  no;
+        value               uniform (-4.2352 -0.6139 0);
+    }
+
+    entrada_aire
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    salida_canal
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    tapa_canal
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    backgroundBox
+    {
+        type            noSlip;
+    }
+}
+
+// ************************************************************************* //

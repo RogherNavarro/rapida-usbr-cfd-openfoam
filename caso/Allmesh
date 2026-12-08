@@ -1,0 +1,36 @@
+#!/bin/bash
+cd "${0%/*}" || exit 1
+# Deteccion automatica de OpenFOAM ESI (v2606 / v2512 o superior instalada)
+if [ -z "${WM_PROJECT_DIR:-}" ]; then
+    for rc in \
+        /usr/lib/openfoam/openfoam2606/etc/bashrc \
+        /usr/lib/openfoam/openfoam2512/etc/bashrc \
+        /opt/openfoam2606/etc/bashrc \
+        /opt/openfoam2512/etc/bashrc \
+        /usr/lib/openfoam/openfoam*/etc/bashrc \
+        /opt/openfoam*/etc/bashrc; do
+        if [ -f "$rc" ]; then
+            # shellcheck disable=SC1090
+            source "$rc"
+            break
+        fi
+    done
+fi
+. "${WM_PROJECT_DIR:?ERROR: No se detecto OpenFOAM ESI instalado}"/bin/tools/RunFunctions
+
+# Evitar sobre-suscripcion de hilos en servidores 32 vCPU / 16 cores fisicos
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+
+for s in base_canal.stl paredes_canal.stl tapa_canal.stl entrada_agua.stl entrada_aire.stl salida_canal.stl; do
+    if [ ! -f "constant/triSurface/$s" ]; then
+        echo ">>> ERROR: Falta constant/triSurface/$s"
+        exit 1
+    fi
+done
+
+runApplication -a blockMesh
+runApplication -a surfaceFeatureExtract
+runApplication -a snappyHexMesh -overwrite
+runApplication -a checkMesh

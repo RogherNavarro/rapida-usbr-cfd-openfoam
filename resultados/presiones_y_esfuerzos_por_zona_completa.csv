@@ -1,0 +1,49 @@
+case_id,patch,zone,wet_faces,wet_area_m2,p_min_kPa,p_p01_kPa,p_mean_kPa,p_p95_kPa,p_max_kPa,total_normal_force_kN,sigma_cav_p01_3631m,sigma_cav_min_3631m,k_mean_m2s2,nut_mean_m2s
+M3_gruesa,base_canal,I-A: Entrada y Codo Superior (0-15 m),5993,30.492,-5.79,-0.72,5.53,8.87,11.11,168.7,1.129,1.037,0.238,0.000402
+M3_gruesa,base_canal,I-B: Tramos Lineales 1-2 (15-65 m),18679,103.234,-20.02,-9.17,2.8,6.53,22.26,289.1,0.976,0.779,0.9035,0.00081
+M3_gruesa,base_canal,I-C: Curva Vertical Parabolica (65-81.72 m),6768,44.741,-27.53,-13.39,0.62,6.32,23.09,27.72,0.413,0.295,1.3509,0.001003
+M3_gruesa,base_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),2724,21.131,-52.62,-20.22,2.68,41.23,86.69,56.67,0.356,0.086,2.1346,0.001147
+M3_gruesa,base_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),10571,38.879,-175.97,-55.36,5.46,46.7,110.88,212.37,0.063,-0.941,1.8023,0.001034
+M3_gruesa,base_canal,III-AB: Transicion y Recto Salida (102.03-109 m),2436,13.484,-13.31,-6.42,2.86,7.25,13.33,38.59,1.026,0.901,0.4725,0.000644
+M3_gruesa,base_canal,III-C: Curva Horizontal Salida (109-115.5 m),2077,10.657,-4.47,-1.21,9.04,20.48,31.29,96.37,0.514,0.487,0.5819,0.000681
+M3_gruesa,base_canal,III-D: Tramo Recto Final (115.5-128.67 m),4723,21.21,-7.51,-0.07,5.15,12.44,15.85,109.14,0.523,0.462,0.5573,0.000675
+M3_gruesa,paredes_canal,I-A: Entrada y Codo Superior (0-15 m),4710,21.152,-4.34,-1.29,3.05,8.65,10.94,64.42,1.119,1.063,0.2255,0.000352
+M3_gruesa,paredes_canal,I-B: Tramos Lineales 1-2 (15-65 m),15097,45.3,-15.39,-5.66,1.27,6.72,14.77,57.57,1.039,0.863,0.8106,0.000614
+M3_gruesa,paredes_canal,I-C: Curva Vertical Parabolica (65-81.72 m),4411,10.318,-23.41,-12.91,0.31,5.76,25.57,3.16,0.417,0.329,1.2198,0.000712
+M3_gruesa,paredes_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),1894,3.28,-23.93,-18.82,0.89,19.24,43.19,2.92,0.367,0.325,2.0428,0.00083
+M3_gruesa,paredes_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),3788,11.546,-75.33,-12.2,2.59,19.02,60.0,29.87,0.423,-0.103,1.1744,0.000728
+M3_gruesa,paredes_canal,III-AB: Transicion y Recto Salida (102.03-109 m),1877,5.305,-7.66,-3.93,1.77,6.73,12.41,9.39,1.071,1.003,0.4606,0.00048
+M3_gruesa,paredes_canal,III-C: Curva Horizontal Salida (109-115.5 m),1681,10.3,-5.91,-3.39,6.73,19.57,24.92,69.28,0.496,0.475,0.526,0.000626
+M3_gruesa,paredes_canal,III-D: Tramo Recto Final (115.5-128.67 m),3248,18.532,-6.15,-2.36,2.82,11.78,13.07,52.32,0.504,0.473,0.5187,0.0006
+M2_media,base_canal,I-A: Entrada y Codo Superior (0-15 m),5998,30.504,-5.09,-0.48,5.54,8.9,10.54,169.07,1.133,1.05,0.2331,0.000397
+M2_media,base_canal,I-B: Tramos Lineales 1-2 (15-65 m),18664,103.18,-18.41,-7.37,2.82,6.13,19.15,291.3,1.008,0.808,0.9029,0.000818
+M2_media,base_canal,I-C: Curva Vertical Parabolica (65-81.72 m),6814,44.62,-26.46,-11.57,0.64,5.63,20.65,28.65,0.428,0.304,1.3044,0.00099
+M2_media,base_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),2969,21.548,-43.5,-16.8,2.61,41.43,74.08,56.21,0.384,0.162,1.7505,0.001023
+M2_media,base_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),11898,43.527,-139.39,-36.56,6.3,49.06,171.94,274.03,0.22,-0.636,1.7233,0.001054
+M2_media,base_canal,III-AB: Transicion y Recto Salida (102.03-109 m),2654,14.664,-5.49,-2.64,4.56,8.38,12.67,66.89,1.094,1.042,0.4614,0.000644
+M2_media,base_canal,III-C: Curva Horizontal Salida (109-115.5 m),1943,11.525,-2.0,-0.57,7.29,18.38,25.94,83.99,0.519,0.507,0.5462,0.000716
+M2_media,base_canal,III-D: Tramo Recto Final (115.5-128.67 m),4622,23.693,-8.47,-0.3,4.21,10.17,13.82,99.84,0.522,0.454,0.5666,0.000713
+M2_media,paredes_canal,I-A: Entrada y Codo Superior (0-15 m),4764,21.094,-3.35,-1.03,3.09,8.61,10.37,65.08,1.123,1.081,0.22,0.000348
+M2_media,paredes_canal,I-B: Tramos Lineales 1-2 (15-65 m),15031,43.757,-13.16,-4.08,1.3,5.62,11.22,56.84,1.068,0.903,0.7995,0.000613
+M2_media,paredes_canal,I-C: Curva Vertical Parabolica (65-81.72 m),4577,9.243,-23.02,-12.07,0.28,5.41,20.72,2.63,0.424,0.332,1.1908,0.000678
+M2_media,paredes_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),1870,2.985,-25.45,-12.35,0.77,12.58,43.11,2.31,0.421,0.312,1.7512,0.000753
+M2_media,paredes_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),4257,19.774,-56.0,-11.11,2.26,17.24,122.17,44.7,0.432,0.058,1.323,0.000879
+M2_media,paredes_canal,III-AB: Transicion y Recto Salida (102.03-109 m),2185,10.943,-3.75,-1.68,2.15,7.63,12.15,23.49,1.112,1.074,0.4242,0.000553
+M2_media,paredes_canal,III-C: Curva Horizontal Salida (109-115.5 m),1560,8.308,-2.73,-0.99,6.35,17.82,24.63,52.78,0.516,0.501,0.4917,0.000606
+M2_media,paredes_canal,III-D: Tramo Recto Final (115.5-128.67 m),3168,15.826,-7.86,-1.56,2.81,9.76,14.33,44.53,0.511,0.459,0.499,0.00057
+M1_fina,base_canal,I-A: Entrada y Codo Superior (0-15 m),6522,30.515,-4.46,-0.34,5.51,8.84,10.09,168.27,1.136,1.061,0.2338,0.000415
+M1_fina,base_canal,I-B: Tramos Lineales 1-2 (15-65 m),20094,102.474,-14.64,-3.63,2.79,5.63,12.62,285.65,1.076,0.876,0.8341,0.000814
+M1_fina,base_canal,I-C: Curva Vertical Parabolica (65-81.72 m),7266,43.987,-15.46,-8.0,0.57,3.89,11.05,24.99,0.457,0.395,1.103,0.000919
+M1_fina,base_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),3988,21.294,-21.94,-8.23,2.72,24.69,65.96,57.83,0.456,0.341,1.358,0.000807
+M1_fina,base_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),16291,43.243,-134.23,-30.48,6.12,40.79,139.38,264.43,0.27,-0.593,1.774,0.001069
+M1_fina,base_canal,III-AB: Transicion y Recto Salida (102.03-109 m),2875,14.733,-3.51,-1.6,4.72,8.55,12.67,69.57,1.113,1.078,0.3388,0.000558
+M1_fina,base_canal,III-C: Curva Horizontal Salida (109-115.5 m),2418,10.815,-1.7,-0.32,7.65,19.07,24.66,82.76,0.521,0.51,0.485,0.000644
+M1_fina,base_canal,III-D: Tramo Recto Final (115.5-128.67 m),5089,23.238,-8.26,0.11,4.96,10.49,17.93,115.3,0.525,0.455,0.4972,0.00068
+M1_fina,paredes_canal,I-A: Entrada y Codo Superior (0-15 m),5006,21.092,-3.92,-0.84,3.07,8.58,10.2,64.76,1.127,1.071,0.2179,0.000361
+M1_fina,paredes_canal,I-B: Tramos Lineales 1-2 (15-65 m),14526,40.002,-12.91,-4.64,1.27,5.99,13.5,50.7,1.058,0.908,0.7471,0.000577
+M1_fina,paredes_canal,I-C: Curva Vertical Parabolica (65-81.72 m),4435,7.842,-12.39,-8.13,0.06,5.57,11.09,0.49,0.456,0.421,1.0689,0.000605
+M1_fina,paredes_canal,I-D: Caida Inclinada y Expansion (81.72-87.23 m),1440,2.208,-10.64,-8.46,0.46,9.85,36.19,1.02,0.454,0.436,1.4817,0.000683
+M1_fina,paredes_canal,II: Poza Disipadora USBR Tipo II (87.23-102.03 m),7089,23.413,-41.06,-8.6,2.0,13.1,73.89,46.9,0.452,0.182,1.4306,0.000951
+M1_fina,paredes_canal,III-AB: Transicion y Recto Salida (102.03-109 m),2463,11.756,-2.96,-1.26,2.04,7.54,12.04,24.02,1.119,1.088,0.3671,0.00056
+M1_fina,paredes_canal,III-C: Curva Horizontal Salida (109-115.5 m),2157,13.488,-2.59,-1.61,4.9,17.68,23.39,66.03,0.511,0.503,0.4317,0.000654
+M1_fina,paredes_canal,III-D: Tramo Recto Final (115.5-128.67 m),3457,16.301,-6.68,-1.68,2.81,10.79,18.55,45.79,0.51,0.468,0.4198,0.000539

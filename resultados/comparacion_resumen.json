@@ -1,0 +1,38 @@
+{
+  "Zona I: Rapida (s=3-87.2 m)": {
+    "N_slices": 14,
+    "h_3D_mean_m": 0.375,
+    "h_2D_mean_m": 0.3689,
+    "RMSE_h_m": 0.0747,
+    "MAE_h_m": 0.0459,
+    "Bias_h_3D_minus_2D_m": 0.0061,
+    "V_3D_mean_ms": 12.135,
+    "V_2D_mean_ms": 11.229,
+    "RMSE_V_ms": 1.106,
+    "Bias_V_3D_minus_2D_ms": 0.906
+  },
+  "Zona II: Poza Disipadora USBR II (s=88.5-102.1 m)": {
+    "N_slices": 10,
+    "h_3D_mean_m": 0.4291,
+    "h_2D_mean_m": 0.1979,
+    "RMSE_h_m": 0.3276,
+    "MAE_h_m": 0.2327,
+    "Bias_h_3D_minus_2D_m": 0.2312,
+    "V_3D_mean_ms": 9.394,
+    "V_2D_mean_ms": 12.751,
+    "RMSE_V_ms": 4.739,
+    "Bias_V_3D_minus_2D_ms": -3.357
+  },
+  "Zona III: Canal de Salida y Curva (s=103.5-128.0 m)": {
+    "N_slices": 10,
+    "h_3D_mean_m": 0.5082,
+    "h_2D_mean_m": 0.5978,
+    "RMSE_h_m": 0.2249,
+    "MAE_h_m": 0.2147,
+    "Bias_h_3D_minus_2D_m": -0.0897,
+    "V_3D_mean_ms": 7.685,
+    "V_2D_mean_ms": 6.771,
+    "RMSE_V_ms": 2.481,
+    "Bias_V_3D_minus_2D_ms": 0.914
+  }
+}

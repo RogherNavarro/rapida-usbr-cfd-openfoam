@@ -1,0 +1,73 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      k;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+// Aire ambiente en calma: k_air = 1e-4 m2/s2
+// Entrada de agua (I = 5%, V0 = 4.2794 m/s): k_water = 0.0687 m2/s2
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   uniform 1e-4;
+
+boundaryField
+{
+    base_canal
+    {
+        type            kqRWallFunction;
+        value           uniform 0.0687;
+    }
+
+    paredes_canal
+    {
+        type            kqRWallFunction;
+        value           uniform 0.0687;
+    }
+
+    entrada_agua
+    {
+        type            turbulentIntensityKineticEnergyInlet;
+        intensity       0.05;
+        value           uniform 0.0687;
+    }
+
+    entrada_aire
+    {
+        type            inletOutlet;
+        inletValue      uniform 1e-4;
+        value           uniform 1e-4;
+    }
+
+    salida_canal
+    {
+        type            inletOutlet;
+        inletValue      uniform 1e-4;
+        value           uniform 1e-4;
+    }
+
+    tapa_canal
+    {
+        type            inletOutlet;
+        inletValue      uniform 1e-4;
+        value           uniform 1e-4;
+    }
+
+    backgroundBox
+    {
+        type            kqRWallFunction;
+        value           uniform 0.0687;
+    }
+}
+
+// ************************************************************************* //

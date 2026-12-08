@@ -1,0 +1,59 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2606                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      surfaceFeatureExtractDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+base_canal.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+paredes_canal.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+tapa_canal.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+entrada_agua.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+entrada_aire.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+salida_canal.stl
+{
+    extractionMethod    extractFromSurface;
+    includedAngle       150;
+    writeFeatureEdgeMesh yes;
+}
+
+// ************************************************************************* //
