@@ -1,15 +1,15 @@
-qoi,unit,M3_gruesa,M2_media,M1_fina,r32,r21,R_ratio,regime,p_apparent,p_used,phi_ext_21,ea21_pct,ea32_pct,e_ext21_pct,GCI_fine21_pct
-I-A: Codo Sup. tirante máx. (s=6.5 m),m,0.97,0.9747,1.0141,2.0,2.0,8.383,Divergencia monotonica local,,2.0,1.0272,3.885,0.482,1.279,1.619
-I-B: Rápida Fin Tramo 1 velocidad (s=40.0 m),m/s,11.883,12.05,12.182,2.0,2.0,0.7904,Convergencia monotonica,0.339,1.0,12.314,1.084,1.386,1.072,1.354
-I-B: Rápida P.C. velocidad (s=65.0 m),m/s,13.632,13.605,13.955,2.0,2.0,-12.963,Oscilacion divergente,,2.0,14.0717,2.508,0.198,0.829,1.045
-I-C: Curva Parabólica velocidad P.T. (s=81.7 m),m/s,16.209,16.381,16.213,2.0,2.0,-0.9767,Convergencia oscilatoria,,2.0,16.157,1.036,1.05,0.347,0.432
-I-C: Curva Parabólica presión mín. solera,kPa,-27.53,-26.46,-15.46,2.0,2.0,10.2804,Divergencia monotonica local,,2.0,-11.7933,71.151,4.044,31.091,29.646
-I-D: Pie rápida velocidad media (s=87.2 m),m/s,15.143,15.255,15.36,2.0,2.0,0.9375,Convergencia monotonica,0.093,1.0,15.465,0.684,0.734,0.679,0.854
-II: Poza USBR II tirante medio (s=88.5-100.8 m),m,0.3344,0.3871,0.4158,2.0,2.0,0.5462,Convergencia monotonica,0.873,0.873,0.4505,6.922,13.616,7.691,10.414
-II: Poza USBR II velocidad zona rodillo (s=93-100.8 m),m/s,8.7378,8.7678,8.0489,2.0,2.0,-23.963,Oscilacion divergente,,2.0,7.8093,8.932,0.342,3.069,3.721
-II: Poza USBR II disipación de energía ΔH,m,12.358,13.405,13.332,2.0,2.0,-0.0697,Convergencia oscilatoria,3.842,2.0,13.3077,0.548,7.811,0.183,0.228
-II: Poza USBR II presión máx. dados Detalle B,kPa,110.88,171.94,139.38,2.0,2.0,-0.5332,Convergencia oscilatoria,0.907,0.907,102.1816,23.361,35.512,36.404,33.361
-II: Poza USBR II presión mín. dados Detalle B,kPa,-175.97,-139.39,-134.23,2.0,2.0,0.1411,Convergencia monotonica,2.826,2.826,-133.3826,3.844,26.243,0.635,0.789
-III-C: Curva Salida tirante máx. (s=112.5 m),m,1.5389,1.414,1.5378,2.0,2.0,-0.9912,Convergencia oscilatoria,,2.0,1.5791,8.05,8.833,2.613,3.354
-III-C: Curva Salida velocidad media (s=112.5 m),m/s,8.676,8.243,8.239,2.0,2.0,0.0092,Convergencia monotonica,6.758,2.0,8.2377,0.049,5.253,0.016,0.02
-III-C: Curva Salida fuerza en muros (paredes_canal),kN,69.28,52.78,66.03,2.0,2.0,-0.803,Convergencia oscilatoria,0.316,1.0,79.28,20.067,31.262,16.713,25.083
+qoi,unit,M3_gruesa,M2_media,M1_fina,h3_eff_m,h2_eff_m,h1_eff_m,r32_global,r21_global,e32_over_e21,regime_global,p_apparent_global,p_used_global,phi_ext_21_global,ea21_pct,ea32_pct,e_ext21_pct_global,GCI_fine21_global_pct,GCI_fine21_poza_r2_pct
+I-A: Codo Sup. tirante máx. (s=6.5 m),m,0.97,0.9747,1.0141,0.175049,0.145691,0.093643,1.2015,1.5558,0.1193,Divergencia local,2.131,2.0,1.0418,3.885,0.482,2.662,3.419,1.619
+I-B: Rápida Fin Tramo 1 velocidad (s=40.0 m),m/s,11.883,12.05,12.182,0.175049,0.145691,0.093643,1.2015,1.5558,1.2652,Convergencia monótona,3.876,2.0,12.2749,1.084,1.386,0.757,0.953,1.354
+I-B: Rápida P.C. velocidad (s=65.0 m),m/s,13.632,13.605,13.955,0.175049,0.145691,0.093643,1.2015,1.5558,-0.0771,Oscilación divergente,3.992,2.0,14.2014,2.508,0.198,1.735,2.207,1.045
+I-C: Curva Parabólica velocidad P.T. (s=81.7 m),m/s,16.209,16.381,16.213,0.175049,0.145691,0.093643,1.2015,1.5558,-1.0238,Convergencia oscilatoria,0.076,1.0,15.9107,1.036,1.05,1.9,2.33,0.432
+I-C: Curva Parabólica presión mín. solera,kPa,-27.53,-26.46,-15.46,0.175049,0.145691,0.093643,1.2015,1.5558,0.0973,Divergencia local,2.47,2.0,-7.7165,71.151,4.044,100.349,62.609,29.646
+I-D: Pie rápida velocidad media (s=87.2 m),m/s,15.143,15.255,15.36,0.175049,0.145691,0.093643,1.2015,1.5558,1.0667,Convergencia monótona,3.237,2.0,15.4339,0.684,0.734,0.479,0.602,0.854
+II: Poza USBR II tirante medio (s=88.5-100.8 m),m,0.3344,0.3871,0.4158,0.175049,0.145691,0.093643,1.2015,1.5558,1.8362,Convergencia monótona,5.334,2.0,0.436,6.902,13.614,4.634,6.074,10.414
+II: Poza USBR II velocidad zona rodillo (s=93-100.8 m),m/s,8.7378,8.7678,8.0489,0.175049,0.145691,0.093643,1.2015,1.5558,-0.0417,Oscilación divergente,4.868,2.0,7.5428,8.932,0.342,6.709,7.859,3.721
+II: Poza USBR II disipación de energía ΔH,m,12.358,13.405,13.332,0.175049,0.145691,0.093643,1.2015,1.5558,-14.3425,Convergencia oscilatoria,14.125,2.0,13.2806,0.548,7.811,0.387,0.482,0.228
+II: Poza USBR II presión máx. dados Detalle B,kPa,110.88,171.94,139.38,0.175049,0.145691,0.093643,1.2015,1.5558,-1.8753,Convergencia oscilatoria,2.349,2.0,116.4593,23.361,35.512,19.681,20.556,33.361
+II: Poza USBR II presión mín. dados Detalle B,kPa,-175.97,-139.39,-134.23,0.175049,0.145691,0.093643,1.2015,1.5558,7.0891,Convergencia monótona,11.356,2.0,-130.5976,3.844,26.243,2.781,3.383,0.789
+III-C: Curva Salida tirante máx. (s=112.5 m),m,1.5389,1.414,1.5378,0.175049,0.145691,0.093643,1.2015,1.5558,-1.0089,Convergencia oscilatoria,0.028,1.0,1.7605,8.05,8.833,12.652,18.105,3.354
+III-C: Curva Salida velocidad media (s=112.5 m),m/s,8.676,8.243,8.239,0.175049,0.145691,0.093643,1.2015,1.5558,108.25,Convergencia monótona,25.567,2.0,8.2362,0.049,5.253,0.034,0.043,0.02
+III-C: Curva Salida fuerza en muros (paredes_canal),kN,69.28,52.78,66.03,0.175049,0.145691,0.093643,1.2015,1.5558,-1.2453,Convergencia oscilatoria,0.736,1.0,89.869,20.067,31.262,26.526,45.129,25.083
